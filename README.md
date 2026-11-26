@@ -118,7 +118,7 @@ git commit -m "Update Met deployments to <date of the last deployment>"
 git push
 ```
 
-GitHub Pages updates the live site a minute or two after the push. Don't commit
+Render updates the live site a few minutes after the push. Don't commit
 the PDF; `.gitignore` leaves it out.
 
 ### Other CSV records
@@ -140,7 +140,16 @@ On GitHub Pages the repository is detected from the URL. Hosted elsewhere, set
 
 ## Publishing
 
-Enable GitHub Pages for the `main` branch (root folder) in the repository settings.
+The site is hosted on Render as a static site, set up from `render.yaml`. Every
+push to `main` runs the tests and, if they pass, deploys. There is no server or
+container; Render serves the files as they are.
+
+To set it up again: in Render, choose New > Blueprint, connect this repository,
+and apply. `config.js` names the repository that receives camera submissions;
+change it if the repository moves.
+
+It also works on GitHub Pages (Settings > Pages > `main` branch, root folder),
+where the repository is detected from the URL.
 
 ## Credits
 

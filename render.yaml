@@ -1,0 +1,8 @@
+# Render Blueprint: the map is a static site, so Render serves the files as they
+# are. The tests run as the build step, so a commit that breaks them is not deployed.
+services:
+  - type: web
+    name: london-lfr-map
+    runtime: static
+    buildCommand: npm test
+    staticPublishPath: .
