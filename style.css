@@ -1,0 +1,93 @@
+:root {
+  --bg: #f6f5f2;
+  --panel: #ffffff;
+  --ink: #16191d;
+  --muted: #5b646e;
+  --line: #dcd9d2;
+  --accent: #16191d;
+  --accent-ink: #ffffff;
+  --danger: #b3261e;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; background: var(--bg); }
+body { display: flex; flex-direction: column; }
+h1 { font-size: 1.1rem; margin: 0; letter-spacing: -0.01em; }
+h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 8px; }
+h3 { font-size: 1rem; margin: 6px 0 2px; }
+p { margin: 0 0 8px; }
+.muted { color: var(--muted); }
+.small { font-size: 0.85rem; }
+.block { display: block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+button, .button {
+  border: 1px solid var(--line); background: var(--panel); border-radius: 6px;
+  padding: 7px 12px; cursor: pointer; text-decoration: none; display: inline-block;
+}
+button:hover, .button:hover { border-color: var(--ink); }
+.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.link { border: 0; background: none; padding: 0; text-decoration: underline; color: inherit; }
+.danger { color: var(--danger); }
+input, select, textarea { border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; background: var(--panel); width: 100%; }
+:focus-visible { outline: 2px solid #1d70b8; outline-offset: 1px; }
+
+.topbar {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--line);
+}
+.brand { margin-right: auto; }
+.brand p { margin: 0; font-size: 0.85rem; }
+.search { position: relative; display: flex; gap: 6px; flex: 1 1 280px; max-width: 460px; }
+.search-results {
+  position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 1100;
+  list-style: none; margin: 0; padding: 4px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
+  max-height: 60vh; overflow: auto;
+}
+.search-results button, .site-list button {
+  width: 100%; text-align: left; border: 0; background: none; border-radius: 6px; padding: 7px 8px;
+}
+.search-results button:hover, .site-list button:hover { background: var(--bg); }
+.search-results .note { padding: 7px 8px; }
+
+.layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 340px; }
+.map-wrap { position: relative; min-height: 0; }
+#map { position: absolute; inset: 0; background: #e8e6e0; }
+#map.placing { cursor: crosshair; }
+.banner {
+  position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 1000;
+  background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.25);
+}
+
+.side { overflow-y: auto; background: var(--panel); border-left: 1px solid var(--line); }
+.side section, .side footer { padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.side footer { border-bottom: 0; }
+.checks label { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
+.checks input { width: auto; }
+.field { display: block; margin-top: 10px; }
+.field > span { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 3px; }
+.row { display: flex; gap: 12px; margin-top: 12px; align-items: center; }
+.dot { width: 11px; height: 11px; border-radius: 50%; flex: none; display: inline-block; }
+
+.site-list { list-style: none; margin: 0 -8px; padding: 0; }
+.site-list button { display: flex; gap: 10px; align-items: baseline; }
+
+.popup .tag { color: #fff; font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; font-weight: 600; }
+.popup p { margin: 4px 0; }
+.popup .events { margin: 6px 0; padding-left: 18px; max-height: 180px; overflow: auto; }
+
+@media (max-width: 760px) {
+  body { height: auto; min-height: 100%; }
+  .layout { display: block; }
+  .map-wrap { height: 58vh; }
+  .side { border-left: 0; border-top: 1px solid var(--line); }
+  .brand { flex-basis: 100%; }
+  .banner { white-space: normal; width: max-content; max-width: 90%; text-align: center; }
+}

@@ -1,0 +1,168 @@
+{
+  "Westfields, Stratford": {
+    "lat": 51.543064,
+    "lng": -0.006417,
+    "note": "Geocoded as \"Westfield Stratford City\""
+  },
+  "Stratford Westfields O/S M&S": {
+    "lat": 51.543064,
+    "lng": -0.006417,
+    "note": "Geocoded as \"Westfield Stratford City\""
+  },
+  "Shepherds Bush Westfield": {
+    "lat": 51.507848,
+    "lng": -0.221808,
+    "note": "Geocoded as \"Westfield London, Ariel Way\""
+  },
+  "Bromley High Street j/w Elmfield Road": {
+    "lat": 51.402869,
+    "lng": 0.01833,
+    "note": "Geocoded as \"Elmfield Road, Bromley, BR1\""
+  },
+  "High Street, Bromley": {
+    "lat": 51.406076,
+    "lng": 0.013822,
+    "note": "Same spot as \"Bromley, High Street O/S The Glade\""
+  },
+  "St.Johns Hill o/s Clapham Junction": {
+    "lat": 51.462941,
+    "lng": -0.17067,
+    "note": "Geocoded as \"Clapham Junction station\""
+  },
+  "Clapham Junction": {
+    "lat": 51.462941,
+    "lng": -0.17067,
+    "note": "Geocoded as \"Clapham Junction station\""
+  },
+  "Clapham Junction, St Johns Hill": {
+    "lat": 51.460242,
+    "lng": -0.177286,
+    "note": "Geocoded as \"Saint John's Hill, Wandsworth\""
+  },
+  "Stand j/w Villers St": {
+    "lat": 51.508637,
+    "lng": -0.124803,
+    "note": "Geocoded as \"Villiers Street, Westminster\""
+  },
+  "Victoria Street. J/W Cathedral Walk": {
+    "lat": 51.497768,
+    "lng": -0.141429,
+    "note": "Geocoded as \"Cathedral Walk, Westminster\""
+  },
+  "Victoria Steet": {
+    "lat": 51.496555,
+    "lng": -0.142082,
+    "note": "Geocoded as \"Victoria Street, Westminster\""
+  },
+  "High Street, Lewisham o/s McDonalds": {
+    "lat": 51.456797,
+    "lng": -0.013952,
+    "note": "Geocoded as \"Lewisham High Street\""
+  },
+  "High St, Ilford": {
+    "lat": 51.560652,
+    "lng": 0.078295,
+    "note": "Geocoded as \"Ilford High Road\""
+  },
+  "Ilford High Rd J/W Clements Lane": {
+    "lat": 51.558211,
+    "lng": 0.071842,
+    "note": "Geocoded as \"Clements Road, Ilford\""
+  },
+  "Sydenham Rd, jw Venner Rd": {
+    "lat": 51.426353,
+    "lng": -0.054066,
+    "note": "Geocoded as \"Venner Road, Sydenham\""
+  },
+  "Streatham, O/S Streatham BR.": {
+    "lat": 51.425961,
+    "lng": -0.131313,
+    "note": "Geocoded as \"Streatham railway station\""
+  },
+  "Romford O/S Barclays": {
+    "lat": 51.575451,
+    "lng": 0.18319,
+    "note": "Geocoded as \"South Street, Romford\""
+  },
+  "Southall, South Road j/w High Street": {
+    "lat": 51.506251,
+    "lng": -0.378586,
+    "note": "Geocoded as \"South Road, Southall\""
+  },
+  "Whitechapel,O/ S Train Station": {
+    "lat": 51.519683,
+    "lng": -0.060342,
+    "note": "Geocoded as \"Whitechapel station\""
+  },
+  "High St, Hounslow": {
+    "lat": 51.46958,
+    "lng": -0.35768,
+    "note": "Geocoded as \"Hounslow High Street\""
+  },
+  "High Street, Hounslow": {
+    "lat": 51.46958,
+    "lng": -0.35768,
+    "note": "Geocoded as \"Hounslow High Street\""
+  },
+  "Kings St, Hammersmith": {
+    "lat": 51.492527,
+    "lng": -0.228855,
+    "note": "Geocoded as \"King Street, Hammersmith\""
+  },
+  "East Ham, O/S LiDL": {
+    "lat": 51.538677,
+    "lng": 0.051994,
+    "note": "Geocoded as \"Lidl, High Street North, East Ham\""
+  },
+  "High Rd, Haringey": {
+    "lat": 51.604157,
+    "lng": -0.06626,
+    "note": "Spurs match day (Event PSO, with Love Lane); placed at the stadium on High Road, Tottenham"
+  },
+  "Uxbridge, Pavilions": {
+    "lat": 51.546172,
+    "lng": -0.479919,
+    "note": "Pret on Uxbridge High Street, next to the Pavilions"
+  },
+  "Thornton Heath, High St /Brigstock Rd": {
+    "lat": 51.398697,
+    "lng": -0.098747,
+    "note": "Geocoded as \"Brigstock Road, Thornton Heath\""
+  },
+  "Uxbridge – Baker’s yard": {
+    "lat": 51.546411,
+    "lng": -0.478968,
+    "note": "Geocoded as \"Bakers Yard, Uxbridge\""
+  },
+  "Harrow on the Hill – College Rd": {
+    "lat": 51.580005,
+    "lng": -0.341786,
+    "note": "Geocoded as \"College Road, Harrow\""
+  },
+  "Kilburn High Rd - Kilburn Market.": {
+    "lat": 51.537748,
+    "lng": -0.191353,
+    "note": "Geocoded as \"Kilburn High Road\""
+  },
+  "Kilburn High Rd Market": {
+    "lat": 51.537748,
+    "lng": -0.191353,
+    "note": "Geocoded as \"Kilburn High Road\""
+  },
+  "Tooting B’way, o/s Tube stn": {
+    "lat": 51.428493,
+    "lng": -0.167457,
+    "note": "Geocoded as \"Tooting Broadway station\""
+  },
+  "Tooting B’Way o/s Stn": {
+    "lat": 51.428493,
+    "lng": -0.167457,
+    "note": "Geocoded as \"Tooting Broadway station\""
+  },
+  "Walthamstow High Rd Town Sq": {
+    "lat": 51.58378,
+    "lng": -0.021346,
+    "note": "Geocoded as \"Walthamstow Town Square\""
+  },
+  "Millwall v West Ham, Redwood": null
+}

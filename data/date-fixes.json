@@ -1,0 +1,7 @@
+[
+  { "location": "Leicester Sq O/S", "published": "0029/09/ 26", "date": "29/09/26", "note": "Garbled in the PDF; the rows either side are 29/09/26" },
+  { "location": "Wardour Street", "published": "28/05/25", "date": "28/05/26", "note": "Wrong year; listed between two 28/05/26 rows" },
+  { "location": "North Finchley, jct Percy Rd", "published": "02/03/26", "date": "02/06/26", "note": "Wrong month; listed between 02/06/26 and 03/06/26" },
+  { "location": "Barking, Station Parade", "published": "08/08/26", "date": "08/07/26", "note": "Wrong month; listed between 07/07/26 and 08/07/26" },
+  { "location": "Brixton, o/s Tube stn", "published": "28/10/25", "date": "28/10/26", "note": "Wrong year; listed between 27/10/26 and 29/10/26" }
+]
