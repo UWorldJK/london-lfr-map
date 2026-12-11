@@ -15,7 +15,7 @@ const state = {
   sites: [],          // published sites (deployments grouped by location + cameras)
   pending: [],        // cameras saved on this device only
   types: new Set(Object.keys(TYPES)),
-  rangeDays: 365,
+  rangeDays: 'all',
   placing: false,
   draft: null,        // Leaflet marker while adding
 };
@@ -28,10 +28,21 @@ const map = L.map('map', {
   minZoom: 9,
   maxBounds: [[b.south - 0.3, b.west - 0.6], [b.north + 0.3, b.east + 0.6]],
 });
+// The dark map is the standard OpenStreetMap tiles with a CSS filter (style.css).
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19,
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
 }).addTo(map);
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  for (const b of document.querySelectorAll('[data-theme-choice]')) {
+    b.setAttribute('aria-checked', String(b.dataset.themeChoice === theme));
+  }
+  try { localStorage.setItem('lfr.theme', theme); } catch { /* private window */ }
+}
+for (const b of document.querySelectorAll('[data-theme-choice]')) b.onclick = () => setTheme(b.dataset.themeChoice);
+setTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
 const markerLayer = L.layerGroup().addTo(map);
 const markers = new Map();
 let searchPin = null;
@@ -103,14 +114,17 @@ function render() {
   for (const site of visibleSites()) {
     const color = TYPES[site.type].color;
     const marker = L.circleMarker([site.lat, site.lng], {
-      radius: site.events ? Math.min(7 + Math.sqrt(site.events.length) * 2, 16) : 8,
+      radius: site.events ? Math.min(5 + Math.sqrt(site.events.length) * 1.6, 13) : 6,
       color,
-      weight: 2,
+      weight: 1.5,
+      opacity: 0.9,
       fillColor: color,
-      fillOpacity: site.pending ? 0.15 : 0.55,
+      fillOpacity: site.pending ? 0.15 : 0.7,
+      className: 'site-marker',
       dashArray: site.pending ? '4 3' : null,
     });
-    marker.bindPopup(() => popupContent(site), { maxWidth: 300 });
+    // Keep popups clear of the search bar floating over the top of the map.
+    marker.bindPopup(() => popupContent(site), { maxWidth: 300, autoPanPaddingTopLeft: [20, 90] });
     marker.addTo(markerLayer);
     markers.set(site.id, marker);
   }
@@ -178,6 +192,7 @@ function renderList() {
     list.append(el('li', {}, btn));
   }
   $('list-count').textContent = inView.length ? `(${inView.length})` : '';
+  $('in-view-count').textContent = inView.length.toLocaleString('en-GB');
   $('list-empty').hidden = inView.length > 0;
 }
 
@@ -199,7 +214,8 @@ function buildFilters() {
     wrap.append(el('label', {}, box, el('span', { className: 'dot', style: `background:${t.color}` }), t.label));
   }
   $('range').onchange = (e) => {
-    state.rangeDays = e.target.value === 'all' ? 'all' : Number(e.target.value);
+    const v = e.target.value;
+    state.rangeDays = v === 'all' || v.startsWith('year:') ? v : Number(v);
     render();
   };
 }

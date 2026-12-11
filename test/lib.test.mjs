@@ -40,6 +40,8 @@ test('deployments group by location and filter by date', () => {
   assert.equal(siteVisible(sites[0], { types, rangeDays: 30, today }), true);
   assert.equal(siteVisible(sites[0], { types, rangeDays: 30, today: new Date('2026-09-01T00:00:00Z') }), false);
   assert.equal(siteVisible(sites[0], { types, rangeDays: 'all', today }), true);
+  assert.equal(siteVisible(sites[0], { types, rangeDays: 'year:2026', today }), true);
+  assert.equal(siteVisible(sites[0], { types, rangeDays: 'year:2020-2022', today }), false);
   assert.equal(siteVisible(sites[0], { types: new Set(), rangeDays: 'all', today }), false);
 });
 

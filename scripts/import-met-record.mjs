@@ -1,7 +1,11 @@
 #!/usr/bin/env node
-// Converts a Met Police LFR deployment record (saved as CSV) into data/deployments.json.
+// Converts Met Police LFR deployment records (saved as CSV) into data/deployments.json.
 //
-//   node scripts/import-met-record.mjs record.csv [--geocode] [--source <url>]
+//   node scripts/import-met-record.mjs record.csv [--source <url>] [more.csv [--source <url>]] [--geocode]
+//
+// Give every yearly record at once: the output is rebuilt from the files given, so
+// a record left off the command is left off the map. Each --source names the
+// published record for the file just before it.
 //
 // Columns are matched by header name, so the column order does not matter. A row
 // needs a date and a location; latitude/longitude columns are used when present.
@@ -114,16 +118,33 @@ async function lookup(location) {
 
 async function main() {
   const args = process.argv.slice(2);
-  const file = args.find((a) => !a.startsWith('--') && a !== args[args.indexOf('--source') + 1]);
-  if (!file) {
-    console.error('Usage: node scripts/import-met-record.mjs record.csv [--geocode] [--source <url>]');
+  const records = [];
+  for (let i = 0; i < args.length; i++) {
+    if (args[i] === '--source') {
+      if (!records.length) { console.error('--source must follow the CSV it belongs to'); process.exit(1); }
+      records.at(-1).source = args[++i] ?? '';
+    } else if (!args[i].startsWith('--')) records.push({ file: args[i], source: '' });
+  }
+  if (!records.length) {
+    console.error('Usage: node scripts/import-met-record.mjs record.csv [--source <url>] [more.csv [--source <url>]] [--geocode]');
     process.exit(1);
   }
-  const source = args.includes('--source') ? args[args.indexOf('--source') + 1] : '';
   const cachePath = new URL('data/geocode-cache.json', root);
   const cache = JSON.parse(await readFile(cachePath, 'utf8').catch(() => '{}'));
-  const rows = parseCsv((await readFile(file, 'utf8')).replace(/^﻿/, ''));
-  let { deployments, skipped } = rowsToDeployments(rows, cache);
+  for (const r of records) r.rows = parseCsv((await readFile(r.file, 'utf8')).replace(/^﻿/, ''));
+  const build = () => {
+    const all = [];
+    const skipped = [];
+    for (const r of records) {
+      const out = rowsToDeployments(r.rows, cache);
+      all.push(...out.deployments);
+      if (out.skipped.length) skipped.push(`${r.file} lines ${out.skipped.join(', ')}`);
+    }
+    all.sort((a, b) => a.date.localeCompare(b.date));
+    all.forEach((d, i) => { d.id = `${d.date}-${i + 1}`; });
+    return { deployments: all, skipped };
+  };
+  let { deployments, skipped } = build();
 
   if (args.includes('--geocode')) {
     const missing = [...new Set(deployments.filter((d) => d.lat == null).map((d) => d.location))];
@@ -134,14 +155,15 @@ async function main() {
       await new Promise((r) => setTimeout(r, 1100));
     }
     await writeFile(cachePath, `${JSON.stringify(cache, null, 2)}\n`);
-    ({ deployments, skipped } = rowsToDeployments(rows, cache));
+    ({ deployments, skipped } = build());
   }
 
-  const out = { source, updated: new Date().toISOString().slice(0, 10), deployments };
+  const sources = records.map((r) => r.source).filter(Boolean);
+  const out = { sources, updated: new Date().toISOString().slice(0, 10), deployments };
   await writeFile(new URL('data/deployments.json', root), `${JSON.stringify(out, null, 2)}\n`);
   const unplaced = deployments.filter((d) => d.lat == null);
   console.log(`Wrote ${deployments.length} deployments (${unplaced.length} without coordinates).`);
-  if (skipped.length) console.log(`Skipped ${skipped.length} rows with no date or location: lines ${skipped.join(', ')}`);
+  if (skipped.length) console.log(`Skipped rows with no date or location: ${skipped.join('; ')}`);
   if (unplaced.length) console.log(`Not on the map yet: ${[...new Set(unplaced.map((d) => d.location))].join('; ')}`);
 }
 

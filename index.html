@@ -7,6 +7,7 @@
   <meta name="description" content="A community map of live facial recognition deployments and cameras in London.">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="style.css">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('lfr.theme') || 'dark'; } catch { document.documentElement.dataset.theme = 'dark'; }</script>
 </head>
 <body>
   <header class="topbar">
@@ -14,18 +15,24 @@
       <h1>London Facial Recognition Map</h1>
       <p id="summary" class="muted">Loading…</p>
     </div>
-    <form id="search-form" class="search" role="search" autocomplete="off">
-      <label class="sr-only" for="search-input">Search for a place, street or postcode in London</label>
-      <input id="search-input" type="search" placeholder="Search a place, street or postcode…">
-      <button type="submit">Search</button>
-      <ul id="search-results" class="search-results" hidden></ul>
-    </form>
+    <p class="in-view"><strong id="in-view-count">0</strong> in view</p>
     <button id="add-btn" class="primary" type="button">+ Add a camera</button>
   </header>
 
   <main class="layout">
     <div class="map-wrap">
       <div id="map" aria-label="Map of London"></div>
+      <form id="search-form" class="search" role="search" autocomplete="off">
+        <label class="sr-only" for="search-input">Search for a place, street or postcode in London</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="search-input" type="search" placeholder="Search a place, street or postcode…">
+        <button type="submit" aria-label="Search">→</button>
+        <ul id="search-results" class="search-results" hidden></ul>
+      </form>
+      <div class="theme-toggle" role="radiogroup" aria-label="Map theme">
+        <button type="button" role="radio" data-theme-choice="light" aria-label="Light map">☀</button>
+        <button type="button" role="radio" data-theme-choice="dark" aria-label="Dark map">☾</button>
+      </div>
       <div id="place-banner" class="banner" hidden>
         Click the map where the camera is.
         <button id="cancel-place" type="button" class="link">Cancel</button>
@@ -41,8 +48,13 @@
           <select id="range">
             <option value="30">the last 30 days</option>
             <option value="90">the last 90 days</option>
-            <option value="365" selected>the last 12 months</option>
-            <option value="all">any time</option>
+            <option value="365">the last 12 months</option>
+            <option value="all" selected>any time</option>
+            <option value="year:2026">2026</option>
+            <option value="year:2025">2025</option>
+            <option value="year:2024">2024</option>
+            <option value="year:2023">2023</option>
+            <option value="year:2020-2022">2020 to 2022</option>
           </select>
         </label>
       </section>
@@ -98,6 +110,7 @@
       <footer class="muted small">
         <p id="data-note"></p>
         <p>Police deployment data comes from the Metropolitan Police's published deployment records. Other cameras are reported by the public and reviewed before they appear. A marker shows where a deployment or camera was recorded, not that one is running right now.</p>
+        <p>This map is for information only. We do not own or control any camera shown and are not responsible for anything that happens to them. <a href="terms.html">Terms of use</a></p>
       </footer>
     </aside>
   </main>

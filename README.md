@@ -19,7 +19,7 @@ Then open http://localhost:8000. Tests run with `npm test`.
 | File | What it holds |
 |---|---|
 | `data/deployments.json` | Police deployments, imported from the Met's deployment record. This is what the map reads. |
-| `data/met-record-2026.csv` | The 2026 record as a CSV, extracted from the Met's PDF |
+| `data/met-record-*.csv` | Each of the Met's records as a CSV, extracted from its PDF: 2020–2022, 2023–2024, 2025 and 2026 |
 | `data/date-fixes.json` | Dates that are mistyped in the Met's record, with the corrected date |
 | `data/geocode-overrides.json` | Locations placed by hand because the geocoder got them wrong |
 | `data/geocode-cache.json` | Coordinates for every deployment location |
@@ -35,7 +35,10 @@ comes from OpenStreetMap or from a hand placement listed in
 
 The Met publishes its LFR deployment records at
 https://www.met.police.uk/advice/advice-and-information/fr/facial-recognition-technology/.
-The 2026 record is a PDF that grows as the year goes on. To bring the map up to
+There are four records: 2020–2022 (`lfr-deployment-grid.pdf`), 2023–2024
+(`lfr-deployment-grid-2023-to-2024.pdf`), 2025, and 2026, which is a PDF that
+grows as the year goes on. The older records are laid out differently, and the
+extraction script reads all three layouts. To bring the map up to
 date, you need Node 20 or later and Python 3.
 
 ### 1. Download the record
@@ -96,10 +99,17 @@ coordinates, right-click the spot on https://www.openstreetmap.org and choose
 ### 4. Import
 
 ```bash
-node scripts/import-met-record.mjs data/met-record-2026.csv --source "https://www.met.police.uk/SysSiteAssets/media/downloads/force-content/met/advice/lfr/deployment-records/live-facial-recognition-deployment-record-2026"
+B=https://www.met.police.uk/SysSiteAssets/media/downloads/force-content/met/advice/lfr/deployment-records
+node scripts/import-met-record.mjs \
+  data/met-record-2020-2022.csv --source "$B/lfr-deployment-grid.pdf" \
+  data/met-record-2023-2024.csv --source "$B/lfr-deployment-grid-2023-to-2024.pdf" \
+  data/met-record-2025.csv --source "$B/live-facial-recognition-deployment-record-2025.pdf" \
+  data/met-record-2026.csv --source "$B/live-facial-recognition-deployment-record-2026"
 ```
 
-This rewrites `data/deployments.json`. It prints how many deployments it wrote
+Give every year's CSV, each followed by the link to its record. This rewrites
+`data/deployments.json` from the files given, so a year left off the command is
+left off the map. It prints how many deployments it wrote
 and lists any that have no coordinates. Those are left off the map.
 
 ### 5. Check and publish
@@ -150,6 +160,12 @@ change it if the repository moves.
 
 It also works on GitHub Pages (Settings > Pages > `main` branch, root folder),
 where the repository is detected from the URL.
+
+## Terms
+
+`terms.html` is the site's terms of use, linked from the map's footer. It says the
+map is for information only and that the maintainers are not responsible for the
+cameras or for anything that happens to them.
 
 ## Credits
 

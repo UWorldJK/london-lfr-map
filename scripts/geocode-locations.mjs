@@ -47,7 +47,9 @@ const GENERIC = /^(station|tube station|underground|high (street|road)|the broad
 const trim = (s) => s.replace(/^[ ,]+|[ ,]+$/g, '');
 
 function tidy(location) {
-  return trim(ABBREVIATIONS.reduce((s, [re, to]) => s.replace(re, to), location)
+  // Older records write "Borough – Street" and add notes in brackets.
+  const plain = location.replace(/\([^)]*\)/g, ' ').replace(/\s+[–-]\s+/g, ', ');
+  return trim(ABBREVIATIONS.reduce((s, [re, to]) => s.replace(re, to), plain)
     .replace(/\.+/g, '').replace(/\s+/g, ' ').replace(/\s*,\s*/g, ', '));
 }
 

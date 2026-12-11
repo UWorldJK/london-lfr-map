@@ -1,16 +1,33 @@
 :root {
-  --bg: #f6f5f2;
-  --panel: #ffffff;
-  --ink: #16191d;
-  --muted: #5b646e;
-  --line: #dcd9d2;
-  --accent: #16191d;
-  --accent-ink: #ffffff;
-  --danger: #b3261e;
+  /* Dark is the default; [data-theme="light"] below swaps the palette. */
+  --bg: #0c0e13;
+  --panel: #151922;
+  --raised: #1d222d;
+  --ink: #e9ecf2;
+  --muted: #98a2b3;
+  --line: #2a303c;
+  --accent: #ff5a4f;
+  --accent-ink: #12090a;
+  --danger: #ff7b72;
+  --shadow: 0 6px 20px rgb(0 0 0 / 0.45);
+  color-scheme: dark;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   font-size: 15px;
   line-height: 1.4;
   color: var(--ink);
+}
+[data-theme="light"] {
+  --bg: #f4f5f7;
+  --panel: #ffffff;
+  --raised: #ffffff;
+  --ink: #161a21;
+  --muted: #5b6472;
+  --line: #dde0e6;
+  --accent: #d93a2f;
+  --accent-ink: #ffffff;
+  --danger: #b3261e;
+  --shadow: 0 6px 20px rgb(15 20 30 / 0.16);
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -26,43 +43,90 @@ p { margin: 0 0 8px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 button, input, select, textarea { font: inherit; color: inherit; }
+a { color: var(--accent); }
 button, .button {
-  border: 1px solid var(--line); background: var(--panel); border-radius: 6px;
+  border: 1px solid var(--line); background: var(--raised); border-radius: 8px;
   padding: 7px 12px; cursor: pointer; text-decoration: none; display: inline-block;
 }
 button:hover, .button:hover { border-color: var(--ink); }
 .primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
 .link { border: 0; background: none; padding: 0; text-decoration: underline; color: inherit; }
 .danger { color: var(--danger); }
-input, select, textarea { border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; background: var(--panel); width: 100%; }
-:focus-visible { outline: 2px solid #1d70b8; outline-offset: 1px; }
+input, select, textarea { border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; background: var(--raised); width: 100%; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 .topbar {
   display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
   padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--line);
 }
 .brand { margin-right: auto; }
+.brand h1 { font-weight: 700; }
+.brand h1::before {
+  content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 9px;
+  background: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent);
+  vertical-align: 1px;
+}
 .brand p { margin: 0; font-size: 0.85rem; }
-.search { position: relative; display: flex; gap: 6px; flex: 1 1 280px; max-width: 460px; }
+.in-view { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.in-view strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* Search floats over the top of the map. */
+.search {
+  position: absolute; top: 14px; left: 14px; right: 14px; max-width: 520px; z-index: 1000;
+  display: flex; align-items: center; gap: 6px; padding: 6px 6px 6px 12px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow);
+}
+.search input { border: 0; background: none; padding: 8px 4px; }
+.search input:focus-visible { outline: 0; }
+.search:focus-within { border-color: var(--accent); }
+.search-icon { width: 18px; height: 18px; flex: none; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; }
+.search button[type="submit"] { flex: none; width: 38px; height: 34px; padding: 0; font-size: 1.05rem; }
 .search-results {
-  position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 1100;
+  position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 1100;
   list-style: none; margin: 0; padding: 4px; background: var(--panel);
-  border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
+  border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow);
   max-height: 60vh; overflow: auto;
 }
 .search-results button, .site-list button {
   width: 100%; text-align: left; border: 0; background: none; border-radius: 6px; padding: 7px 8px;
 }
-.search-results button:hover, .site-list button:hover { background: var(--bg); }
+.search-results button:hover, .site-list button:hover { background: var(--raised); }
 .search-results .note { padding: 7px 8px; }
 
 .layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 340px; }
 .map-wrap { position: relative; min-height: 0; }
-#map { position: absolute; inset: 0; background: #e8e6e0; }
+#map { position: absolute; inset: 0; background: var(--bg); }
+
+/* Light / dark switch, bottom right of the map. */
+.theme-toggle {
+  position: absolute; right: 14px; bottom: 28px; z-index: 1000;
+  display: flex; flex-direction: column; gap: 4px; padding: 4px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 999px; box-shadow: var(--shadow);
+}
+.theme-toggle button { width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--muted); font-size: 1rem; }
+.theme-toggle button[aria-checked="true"] { background: var(--accent); color: var(--accent-ink); }
+
+/* Dark map: OpenStreetMap tiles inverted and muted. */
+[data-theme="dark"] .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.35); }
+
+/* Dots glow a little, like lights on a night map. */
+.site-marker { filter: drop-shadow(0 0 2px currentColor); }
+[data-theme="light"] .site-marker { filter: none; }
+
+/* Leaflet's own controls and popups, in the page's colours. */
+.leaflet-container { font: inherit; }
+.leaflet-bar a, .leaflet-bar a:hover { background: var(--panel); color: var(--ink); border-color: var(--line); }
+.leaflet-bar { border: 1px solid var(--line) !important; border-radius: 10px !important; overflow: hidden; box-shadow: var(--shadow) !important; }
+.leaflet-top.leaflet-left { top: 72px; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--panel); color: var(--ink); box-shadow: var(--shadow); }
+.leaflet-popup-content-wrapper { border-radius: 12px; border: 1px solid var(--line); }
+.leaflet-container a.leaflet-popup-close-button { color: var(--muted); }
+.leaflet-control-attribution { background: color-mix(in srgb, var(--panel) 80%, transparent) !important; color: var(--muted); }
+.leaflet-control-attribution a { color: var(--muted); }
 #map.placing { cursor: crosshair; }
 .banner {
-  position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 1000;
-  background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 999px; white-space: nowrap;
+  position: absolute; top: 76px; left: 50%; transform: translateX(-50%); z-index: 1000;
+  background: var(--accent); color: var(--accent-ink); font-weight: 600; padding: 8px 14px; border-radius: 999px; white-space: nowrap;
   box-shadow: 0 4px 14px rgb(0 0 0 / 0.25);
 }
 
@@ -79,7 +143,7 @@ input, select, textarea { border: 1px solid var(--line); border-radius: 6px; pad
 .site-list { list-style: none; margin: 0 -8px; padding: 0; }
 .site-list button { display: flex; gap: 10px; align-items: baseline; }
 
-.popup .tag { color: #fff; font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; font-weight: 600; }
+.popup .tag { color: #fff; text-shadow: 0 1px 1px rgb(0 0 0 / 0.3); font-size: 0.72rem; padding: 2px 7px; border-radius: 999px; font-weight: 600; }
 .popup p { margin: 4px 0; }
 .popup .events { margin: 6px 0; padding-left: 18px; max-height: 180px; overflow: auto; }
 
@@ -89,5 +153,14 @@ input, select, textarea { border: 1px solid var(--line); border-radius: 6px; pad
   .map-wrap { height: 58vh; }
   .side { border-left: 0; border-top: 1px solid var(--line); }
   .brand { flex-basis: 100%; }
+  .in-view { margin-right: auto; }
   .banner { white-space: normal; width: max-content; max-width: 90%; text-align: center; }
 }
+
+/* Terms page: an ordinary scrolling document. */
+body.doc { display: block; height: auto; }
+.doc .brand h1 a { color: inherit; text-decoration: none; }
+.doc-body { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; line-height: 1.55; }
+.doc-body h1 { font-size: 1.6rem; margin: 0 0 4px; }
+.doc-body h2 { font-size: 1rem; text-transform: none; letter-spacing: 0; color: var(--ink); margin: 28px 0 6px; }
+.doc-body ul { padding-left: 20px; }

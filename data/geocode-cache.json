@@ -1323,5 +1323,1260 @@
     "lat": 51.546172,
     "lng": -0.479919,
     "matched": "Pret on Uxbridge High Street, next to the Pavilions"
+  },
+  "high st north, east ham": {
+    "lat": 51.548238,
+    "lng": 0.0484717,
+    "matched": "High Street North, Manor Park, London Borough of Newham, Greater London, England, E12 6DZ, United Kingdom"
+  },
+  "green st, newham": {
+    "lat": 51.5351981,
+    "lng": 0.0354913,
+    "matched": "Green Street, Upton Park, London Borough of Newham, Greater London, England, E13 9AT, United Kingdom"
+  },
+  "camberwell green": {
+    "lat": 51.4750584,
+    "lng": -0.0932393,
+    "matched": "Camberwell Green, Elmington Estate, Denmark Hill, Camberwell, London Borough of Southwark, Greater London, England, SE5 0AU, United Kingdom"
+  },
+  "wembley central": {
+    "lat": 51.5523278,
+    "lng": -0.2966751,
+    "matched": "Wembley Central, Central Square, Alperton, London Borough of Brent, Greater London, England, HA9 7AJ, United Kingdom"
+  },
+  "streatham high rd": {
+    "lat": 51.4231524,
+    "lng": -0.1295888,
+    "matched": "Streatham High Road, Manor Park, Streatham, London Borough of Lambeth, Greater London, England, SW16 3HD, United Kingdom"
+  },
+  "stratford b’way": {
+    "lat": 51.5401798,
+    "lng": 0.0004929,
+    "matched": "Broadway, Stratford, London Borough of Newham, Greater London, England, E15 4QS, United Kingdom"
+  },
+  "town sq, walthamstow": {
+    "lat": 51.5837799,
+    "lng": -0.0213461,
+    "matched": "Walthamstow Town Square, Leyton, London Borough of Waltham Forest, Greater London, England, E17 7JN, United Kingdom"
+  },
+  "walworth rd": {
+    "lat": 51.4887214,
+    "lng": -0.0960067,
+    "matched": "Walworth Road, Browning Estate, Walworth, London Borough of Southwark, Greater London, England, SE17 1RL, United Kingdom"
+  },
+  "leyton": {
+    "lat": 51.5696734,
+    "lng": -0.015681,
+    "matched": "Leyton, London Borough of Waltham Forest, Greater London, England, E10 5AX, United Kingdom"
+  },
+  "barking": {
+    "lat": 51.5402677,
+    "lng": 0.0793235,
+    "matched": "Barking, Station Parade, Thames View, Barking, Greater London, England, IG11 8TU, United Kingdom"
+  },
+  "oxford st": {
+    "lat": 51.5158219,
+    "lng": -0.1372682,
+    "matched": "Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1D 2JQ, United Kingdom"
+  },
+  "hammersmith broadway": {
+    "lat": 51.4931031,
+    "lng": -0.2240263,
+    "matched": "Hammersmith Broadway, Hammersmith, London Borough of Hammersmith and Fulham, Greater London, England, W6 9DL, United Kingdom"
+  },
+  "westfield, shepherds bush": {
+    "lat": 51.5078484,
+    "lng": -0.221808,
+    "matched": "Westfield, Ariel Way, Shepherd's Bush, London Borough of Hammersmith and Fulham, Greater London, England, W12 7SL, United Kingdom"
+  },
+  "tooting b’way": {
+    "lat": 51.4277387,
+    "lng": -0.1682905,
+    "matched": "Tooting Broadway, Tooting High Street, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TA, United Kingdom"
+  },
+  "deptford high st": {
+    "lat": 51.4798088,
+    "lng": -0.0261722,
+    "matched": "Deptford High Street, Albury Court, Deptford, London Borough of Lewisham, Greater London, England, SE8 3DR, United Kingdom"
+  },
+  "west croydon": {
+    "lat": 51.378808,
+    "lng": -0.1020387,
+    "matched": "West Croydon, Station Road, Broad Green, London Borough of Croydon, Greater London, England, CR0 2TA, United Kingdom"
+  },
+  "wood green": {
+    "lat": 51.5972054,
+    "lng": -0.1099585,
+    "matched": "Wood Green, Greater London, England, N22 6DR, United Kingdom"
+  },
+  "ealing b’way": {
+    "lat": 51.5149803,
+    "lng": -0.3004067,
+    "matched": "Ealing Broadway, The Broadway, Park Royal, London Borough of Ealing, Greater London, England, W5 2NU, United Kingdom"
+  },
+  "deptford high street": {
+    "lat": 51.4798088,
+    "lng": -0.0261722,
+    "matched": "Deptford High Street, Albury Court, Deptford, London Borough of Lewisham, Greater London, England, SE8 3DR, United Kingdom"
+  },
+  "high st, bromley": {
+    "lat": 51.3766858,
+    "lng": -0.0192745,
+    "matched": "High Street, West Wickham, London Borough of Bromley, Greater London, England, BR4 0LT, United Kingdom"
+  },
+  "high st, camden": {
+    "lat": 51.5352044,
+    "lng": -0.1388234,
+    "matched": "VIP Nails London, 18, Camden High Street, Fitzrovia, London Borough of Camden, Greater London, England, NW1 0JH, United Kingdom"
+  },
+  "george st, croydon": {
+    "lat": 51.3739003,
+    "lng": -0.0989116,
+    "matched": "George Street, Broad Green, London Borough of Croydon, Greater London, England, CR9 1NE, United Kingdom"
+  },
+  "westfield, stratford": {
+    "lat": 51.5430642,
+    "lng": -0.0064165,
+    "matched": "Westfield Stratford City, Westfield Avenue, Stratford, London Borough of Newham, Greater London, England, E20 1HZ, United Kingdom"
+  },
+  "london rd, croydon": {
+    "lat": 51.3779859,
+    "lng": -0.1026454,
+    "matched": "London Road, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UF, United Kingdom"
+  },
+  "bond st stn": {
+    "lat": 51.5139808,
+    "lng": -0.1494231,
+    "matched": "Bond Street, 85, Davies Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1K 5RF, United Kingdom"
+  },
+  "station lane, hornchurch": {
+    "lat": 51.5540053,
+    "lng": 0.2192603,
+    "matched": "Station Lane, Hornchurch, London Borough of Havering, Greater London, England, RM12 6LS, United Kingdom"
+  },
+  "high street, ilford": {
+    "lat": 51.5779684,
+    "lng": 0.0261027,
+    "matched": "High Street, Wanstead, London Borough of Redbridge, Greater London, England, E11 2AE, United Kingdom"
+  },
+  "victoria st": {
+    "lat": 51.4823718,
+    "lng": 0.1426222,
+    "matched": "Victoria Street, Upper Belvedere, London Borough of Bexley, Greater London, England, DA17 5LR, United Kingdom"
+  },
+  "high st, bexleyheath": {
+    "lat": 51.4406473,
+    "lng": 0.153083,
+    "matched": "High Street House, Bexley, London Borough of Bexley, Greater London, England, United Kingdom"
+  },
+  "edgware rd": {
+    "lat": 51.5201935,
+    "lng": -0.1667636,
+    "matched": "Edgware Road, Marylebone Road, Paddington, City of Westminster, Greater London, England, NW1 5NT, United Kingdom"
+  },
+  "richmond high st": {
+    "lat": 51.4123116,
+    "lng": -0.3110464,
+    "matched": "London Electric Bike Co, High Street, Hampton Wick, London Borough of Richmond upon Thames, Greater London, England, KT1 4DA, United Kingdom"
+  },
+  "shoreditch high st": {
+    "lat": 51.5232534,
+    "lng": -0.0744674,
+    "matched": "Shoreditch High Street, Braithwaite Street, Spitalfields, Whitechapel, London Borough of Tower Hamlets, Greater London, England, E1 6GJ, United Kingdom"
+  },
+  "tottenham hale": {
+    "lat": 51.588123,
+    "lng": -0.0599442,
+    "matched": "Tottenham Hale, Ferry Lane, Tottenham Hale, London Borough of Haringey, Greater London, England, N17 9NA, United Kingdom"
+  },
+  "wood green high rd": {
+    "lat": 51.5901207,
+    "lng": -0.103738,
+    "matched": "Wood Green High Road, Turnpike Lane, Duckett's Green, Harringay, London Borough of Haringey, Greater London, England, N8 0PX, United Kingdom"
+  },
+  "poplar – vesey path": {
+    "lat": 51.512129,
+    "lng": -0.014437,
+    "matched": "Vesey Path (geocoder put it elsewhere)"
+  },
+  "station rd, hayes": {
+    "lat": 51.5040982,
+    "lng": -0.4199383,
+    "matched": "Station Road, Hayes, London Borough of Hillingdon, Greater London, England, UB3 4DQ, United Kingdom"
+  },
+  "seven sisters, tottenham": {
+    "lat": 51.5833846,
+    "lng": -0.0716446,
+    "matched": "Seven Sisters, Tottenham Hale, West Green, London Borough of Haringey, Greater London, England, N15 4DA, United Kingdom"
+  },
+  "kings cross station": {
+    "lat": 51.5323954,
+    "lng": -0.1230224,
+    "matched": "London King's Cross, Euston Road, King's Cross, London Borough of Camden, Greater London, England, N1C 4AP, United Kingdom"
+  },
+  "uxbridge rd, shepherds bush": {
+    "lat": 51.504852,
+    "lng": -0.224727,
+    "matched": "Shepherds Bush Green (geocoder put it elsewhere)"
+  },
+  "coventry st, westminster": {
+    "lat": 51.5102665,
+    "lng": -0.1324231,
+    "matched": "Coventry Street, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, W1D 7AG, United Kingdom"
+  },
+  "high st, lewisham": {
+    "lat": 51.4757276,
+    "lng": -0.0259407,
+    "matched": "Deptford High Street, Albury Court, Deptford, London Borough of Lewisham, Greater London, England, SE8 4AD, United Kingdom"
+  },
+  "leicester sq": {
+    "lat": 51.5103136,
+    "lng": -0.1306055,
+    "matched": "Leicester Square, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2H 7LU, United Kingdom"
+  },
+  "romford": {
+    "lat": 51.5760462,
+    "lng": 0.1822646,
+    "matched": "Romford, Greater London, England, RM1 1RX, United Kingdom"
+  },
+  "praed st, paddington": {
+    "lat": 51.5154795,
+    "lng": -0.175365,
+    "matched": "Paddington, Praed Street, Paddington, City of Westminster, Greater London, England, W11 2AF, United Kingdom"
+  },
+  "camden": {
+    "lat": 51.539398,
+    "lng": -0.141557,
+    "matched": "Camden Town Station (geocoder put it elsewhere)"
+  },
+  "piccadilly, hard rock": {
+    "lat": 51.5034032,
+    "lng": -0.1491227,
+    "matched": "Piccadilly, Belgravia, City of Westminster, Greater London, England, W1K 1QZ, United Kingdom"
+  },
+  "woolwich": {
+    "lat": 51.4826696,
+    "lng": 0.0623335,
+    "matched": "Woolwich, Greater London, England, SE18 6FX, United Kingdom"
+  },
+  "dagenham": {
+    "lat": 51.5413271,
+    "lng": 0.1481142,
+    "matched": "Dagenham, London Borough of Barking and Dagenham, Greater London, England, RM10 8PE, United Kingdom"
+  },
+  "london bridge": {
+    "lat": 51.508049,
+    "lng": -0.0876715,
+    "matched": "London Bridge, Fisherman's Hall Wharf, Leadenhall Market, Monument, City of London, Greater London, England, EC4R 3TJ, United Kingdom"
+  },
+  "ilford, high rd": {
+    "lat": 51.5622201,
+    "lng": 0.0900463,
+    "matched": "Ilford Fire Station, High Road, Seven Kings, London Borough of Redbridge, Greater London, England, IG1 1ZN, United Kingdom"
+  },
+  "green street, newham": {
+    "lat": 51.5351981,
+    "lng": 0.0354913,
+    "matched": "Green Street, Upton Park, London Borough of Newham, Greater London, England, E13 9AT, United Kingdom"
+  },
+  "walworth rd, southwark": {
+    "lat": 51.490318,
+    "lng": -0.096975,
+    "matched": "Walworth Road, Browning Estate, Elephant and Castle, London Borough of Southwark, Greater London, England, SE17 1RW, United Kingdom"
+  },
+  "brixton rd, brixton": {
+    "lat": 51.4626862,
+    "lng": -0.1151229,
+    "matched": "Brixton Road, Stockwell Park, Brixton, London Borough of Lambeth, Greater London, England, SW9 8EA, United Kingdom"
+  },
+  "stratford, westfields": {
+    "lat": 51.543064,
+    "lng": -0.006417,
+    "matched": "Westfield Stratford City (geocoder put it elsewhere)"
+  },
+  "paddington stn": {
+    "lat": 51.5176622,
+    "lng": -0.1799968,
+    "matched": "Paddington Station, Eastbourne Terrace, Paddington, City of Westminster, Greater London, England, W2 6LH, United Kingdom"
+  },
+  "tooting broadway": {
+    "lat": 51.4277387,
+    "lng": -0.1682905,
+    "matched": "Tooting Broadway, Tooting High Street, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TA, United Kingdom"
+  },
+  "ilford high st": {
+    "lat": 51.5404056,
+    "lng": 0.0503861,
+    "matched": "London Sri Mahalakshmi Temple, 241, High Street North, Manor Park, London Borough of Newham, Greater London, England, E12 6SJ, United Kingdom"
+  },
+  "bethnal green road": {
+    "lat": 51.5266616,
+    "lng": -0.0628596,
+    "matched": "Bethnal Green Road, Spitalfields, Bethnal Green, London Borough of Tower Hamlets, Greater London, England, E2 6LH, United Kingdom"
+  },
+  "green st, upton pk": {
+    "lat": 51.5465533,
+    "lng": 0.0312875,
+    "matched": "Green Street, Upton, London Borough of Newham, Greater London, England, E7 8DA, United Kingdom"
+  },
+  "east ham, high road north": {
+    "lat": 51.547774,
+    "lng": 0.048641,
+    "matched": "High Street North, East Ham (geocoder put it elsewhere)"
+  },
+  "brixton road": {
+    "lat": 51.4778412,
+    "lng": -0.1122349,
+    "matched": "Brixton Road, Myatt's Fields, Oval, London Borough of Lambeth, Greater London, England, SW9 6BH, United Kingdom"
+  },
+  "hatton garden": {
+    "lat": 51.5214238,
+    "lng": -0.1087564,
+    "matched": "Hatton Garden, Holborn, London Borough of Camden, Greater London, England, EC1N 8HP, United Kingdom"
+  },
+  "harlesden": {
+    "lat": 51.5363567,
+    "lng": -0.257833,
+    "matched": "Harlesden, Acton Lane, Harlesden, London Borough of Brent, Greater London, England, NW10 7AA, United Kingdom"
+  },
+  "london rd, morden": {
+    "lat": 51.4018649,
+    "lng": -0.1944384,
+    "matched": "London Road, Morden, London Borough of Merton, Greater London, England, SM4 5HP, United Kingdom"
+  },
+  "upton park": {
+    "lat": 51.5351062,
+    "lng": 0.0339842,
+    "matched": "Upton Park, Green Street, Upton Park, London Borough of Newham, Greater London, England, E13 9AP, United Kingdom"
+  },
+  "bruce grove, tottenham": {
+    "lat": 51.5937114,
+    "lng": -0.0700054,
+    "matched": "Bruce Grove, Moorefield Road, Tottenham Hale, West Green, London Borough of Haringey, Greater London, England, N17 6QY, United Kingdom"
+  },
+  "sutton high st": {
+    "lat": 51.3603133,
+    "lng": -0.1915748,
+    "matched": "London Shepard Church, High Street, Benhilton, London Borough of Sutton, Greater London, England, SM1 1HN, United Kingdom"
+  },
+  "southall": {
+    "lat": 51.5111461,
+    "lng": -0.3755169,
+    "matched": "Southall, Greater London, England, UB1 1PS, United Kingdom"
+  },
+  "walthamstow": {
+    "lat": 51.5844701,
+    "lng": -0.0188186,
+    "matched": "Walthamstow, Greater London, England, E17 3AL, United Kingdom"
+  },
+  "hornsey road": {
+    "lat": 51.5690533,
+    "lng": -0.1237914,
+    "matched": "Hornsey Road, Archway, London Borough of Islington, Greater London, England, N19 3QL, United Kingdom"
+  },
+  "holloway road": {
+    "lat": 51.5528674,
+    "lng": -0.1130095,
+    "matched": "Holloway Road, Lower Holloway, Holloway, London Borough of Islington, Greater London, England, N7 8HS, United Kingdom"
+  },
+  "richmond": {
+    "lat": 51.463278,
+    "lng": -0.301569,
+    "matched": "Richmond Station (geocoder put it elsewhere)"
+  },
+  "t2 heathrow airport": {
+    "lat": 51.4591765,
+    "lng": -0.4594284,
+    "matched": "Heathrow Airport Biomass CHP, London Borough of Hillingdon, Greater London, England, United Kingdom"
+  },
+  "westfield, white city": {
+    "lat": 51.5078484,
+    "lng": -0.221808,
+    "matched": "Westfield, Ariel Way, Shepherd's Bush, London Borough of Hammersmith and Fulham, Greater London, England, W12 7SL, United Kingdom"
+  },
+  "walthamstow market": {
+    "lat": 51.5822077,
+    "lng": -0.0305726,
+    "matched": "Walthamstow Market, Ray Dudley Way, Leyton, London Borough of Waltham Forest, Greater London, England, E17 9SL, United Kingdom"
+  },
+  "covent garden": {
+    "lat": 51.5128732,
+    "lng": -0.1225639,
+    "matched": "Royal Opera House, Bow Street, St Clement Danes, Covent Garden, City of Westminster, Greater London, England, WC2E 9DD, United Kingdom"
+  },
+  "south bank": {
+    "lat": 51.5065325,
+    "lng": -0.1134203,
+    "matched": "South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 9PZ, United Kingdom"
+  },
+  "brixton rd": {
+    "lat": 51.4778412,
+    "lng": -0.1122349,
+    "matched": "Brixton Road, Myatt's Fields, Oval, London Borough of Lambeth, Greater London, England, SW9 6BH, United Kingdom"
+  },
+  "dalston junction": {
+    "lat": 51.543212,
+    "lng": -0.0760128,
+    "matched": "Dalston, London Borough of Hackney, Greater London, England, E8 4AE, United Kingdom"
+  },
+  "knightsbridge": {
+    "lat": 51.5008444,
+    "lng": -0.166965,
+    "matched": "Knightsbridge, City of Westminster, Greater London, England, SW7 1BS, United Kingdom"
+  },
+  "camden, high street": {
+    "lat": 51.5394397,
+    "lng": -0.1426957,
+    "matched": "Camden Town, Camden High Street, Primrose Hill, Chalk Farm, London Borough of Camden, Greater London, England, NW1 7HG, United Kingdom"
+  },
+  "islington, highbury corner": {
+    "lat": 51.545626,
+    "lng": -0.10222,
+    "matched": "Highbury Corner (geocoder put it elsewhere)"
+  },
+  "westminster, bridge street": {
+    "lat": 51.5013562,
+    "lng": -0.1249302,
+    "matched": "Westminster, Bridge Street, Westminster, Millbank, City of Westminster, Greater London, England, SW1A 2LW, United Kingdom"
+  },
+  "westminster, savoy place": {
+    "lat": 51.509162,
+    "lng": -0.121026,
+    "matched": "Savoy Place (geocoder put it elsewhere)"
+  },
+  "westminster, piccadilly": {
+    "lat": 51.5034702,
+    "lng": -0.1517068,
+    "matched": "Apsley House, 149, Piccadilly, Belgravia, City of Westminster, Greater London, England, W1J 7NT, United Kingdom"
+  },
+  "westminster, the mall": {
+    "lat": 51.506082,
+    "lng": -0.130261,
+    "matched": "The Mall, St James (geocoder put it elsewhere)"
+  },
+  "westminster, birdcage walk": {
+    "lat": 51.500289,
+    "lng": -0.140018,
+    "matched": "Birdcage Walk (geocoder put it elsewhere)"
+  },
+  "westminster, wardour st.": {
+    "lat": 51.5109162,
+    "lng": -0.131449,
+    "matched": "W London, 10, Wardour Street, Chinatown, City of Westminster, Greater London, England, W1D 6QF, United Kingdom"
+  },
+  "westminster, wardour st (soho)": {
+    "lat": 51.5109162,
+    "lng": -0.131449,
+    "matched": "W London, 10, Wardour Street, Chinatown, City of Westminster, Greater London, England, W1D 6QF, United Kingdom"
+  },
+  "camden, high street o/s tube station": {
+    "lat": 51.5394397,
+    "lng": -0.1426957,
+    "matched": "Camden Town, Camden High Street, Primrose Hill, Chalk Farm, London Borough of Camden, Greater London, England, NW1 7HG, United Kingdom"
+  },
+  "islington, o/s highbury & islington station": {
+    "lat": 51.5463679,
+    "lng": -0.1036544,
+    "matched": "Highbury & Islington, Holloway Road, Canonbury, Highbury, London Borough of Islington, Greater London, England, N5 1RA, United Kingdom"
+  },
+  "haringey, high rd": {
+    "lat": 51.6000967,
+    "lng": -0.1113012,
+    "matched": "Haringey Civic Centre, High Road, Hornsey, London Borough of Haringey, Greater London, England, N22 8JX, United Kingdom"
+  },
+  "haringey, love lane": {
+    "lat": 51.604552,
+    "lng": -0.070489,
+    "matched": "Love Lane, Tottenham (geocoder put it elsewhere)"
+  },
+  "croydon, george st": {
+    "lat": 51.3749124,
+    "lng": -0.0926717,
+    "matched": "London Trams, George Street, Selhurst, London Borough of Croydon, Greater London, England, CR9 6HD, United Kingdom"
+  },
+  "croydon, northend": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "matched": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "selhurst park, holmesdale rd": {
+    "lat": 51.3982429,
+    "lng": -0.0852551,
+    "matched": "Selhurst Park, Whitehorse Lane, Thornton Heath, London Borough of Croydon, Greater London, England, SE25 6PU, United Kingdom"
+  },
+  "selhurst park, norwood junction": {
+    "lat": 51.4004132,
+    "lng": -0.0852529,
+    "matched": "Selhurst Park Stadium, Whitehorse Lane, South Norwood, London Borough of Croydon, Greater London, England, SE25 6UW, United Kingdom"
+  },
+  "westminster, split deployment oxford st j/w argyll st then moved to wardour street (soho)": {
+    "lat": 51.515002,
+    "lng": -0.141071,
+    "matched": "Argyll Street, Soho (geocoder put it elsewhere)"
+  },
+  "croydon, church st": {
+    "lat": 51.3726999,
+    "lng": -0.105921,
+    "matched": "Croydon Minster, Church Street, Broad Green, London Borough of Croydon, Greater London, England, CR0 1RF, United Kingdom"
+  },
+  "croydon, london rd": {
+    "lat": 51.3784565,
+    "lng": -0.1026293,
+    "matched": "West Croydon Station, London Road, Broad Green, London Borough of Croydon, Greater London, England, CR0 2TA, United Kingdom"
+  },
+  "westminster, wardour street (soho)": {
+    "lat": 51.5109162,
+    "lng": -0.131449,
+    "matched": "W London, 10, Wardour Street, Chinatown, City of Westminster, Greater London, England, W1D 6QF, United Kingdom"
+  },
+  "tooting broadway, o/s tooting broadway stn.": {
+    "lat": 51.4277387,
+    "lng": -0.1682905,
+    "matched": "Tooting Broadway, Tooting High Street, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TA, United Kingdom"
+  },
+  "duke st, london bridge": {
+    "lat": 51.505885,
+    "lng": -0.086728,
+    "matched": "Duke Street Hill (geocoder put it elsewhere)"
+  },
+  "st thomas st, london bridge": {
+    "lat": 51.5037474,
+    "lng": -0.0859092,
+    "matched": "St. Thomas Street, St Olave's Estate, Bermondsey Village, The Borough, London Borough of Southwark, Greater London, England, SE1 9TH, United Kingdom"
+  },
+  "tottenham ct rd - near goodge st – o/s m&s": {
+    "lat": 51.5205978,
+    "lng": -0.1343573,
+    "matched": "Goodge Street, Tottenham Court Road, Fitzrovia, London Borough of Camden, Greater London, England, W1T 2HF, United Kingdom"
+  },
+  "tottenham ct rd, o/s primark": {
+    "lat": 51.5153108,
+    "lng": -0.1298795,
+    "matched": "Tottenham Court Road, Denmark Place, St Giles, Bloomsbury, London Borough of Camden, Greater London, England, WC2H 8NH, United Kingdom"
+  },
+  "westminster –wardour street (soho) o/s waxy’s little sister": {
+    "lat": 51.5111295,
+    "lng": -0.1318044,
+    "matched": "Waxy's Little Sister, 20, Wardour Street, Chinatown, City of Westminster, Greater London, England, W1D 6QG, United Kingdom"
+  },
+  "london bridge – o/s london bridge station, borough high street": {
+    "lat": 51.504876,
+    "lng": -0.085147,
+    "matched": "London Bridge station (geocoder put it elsewhere)"
+  },
+  "tooting broadway – o/s tooting broadway station": {
+    "lat": 51.4277387,
+    "lng": -0.1682905,
+    "matched": "Tooting Broadway, Tooting High Street, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TA, United Kingdom"
+  },
+  "oxford circus j/w argyll street": {
+    "lat": 51.5154617,
+    "lng": -0.1408111,
+    "matched": "Oxford Circus, Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1C 1DD, United Kingdom"
+  },
+  "croydon, church st – o/s barclays": {
+    "lat": 51.5825789,
+    "lng": -0.0189772,
+    "matched": "Barclays, 282-284, Hoe Street, Walthamstow Village, Leyton, London Borough of Waltham Forest, Greater London, England, E17 9QE, United Kingdom"
+  },
+  "bromley high street – o/s kfc": {
+    "lat": 51.4021924,
+    "lng": 0.0159536,
+    "matched": "KFC, 73, High Street, Bromley Park, Plaistow, London Borough of Bromley, Greater London, England, BR1 1JY, United Kingdom"
+  },
+  "croydon, northend- o/s m&s": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "matched": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "clapham junction – o/s cafe nero sw11": {
+    "lat": 51.4622736,
+    "lng": -0.137469,
+    "matched": "Caffè Nero, 186, Clapham High Street, Clapham, London Borough of Lambeth, Greater London, England, SW4 7UG, United Kingdom"
+  },
+  "croydon, northend – opposite m&s": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "matched": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "croydon, northend - - opposite m&s": {
+    "lat": 51.4599863,
+    "lng": -0.305352,
+    "matched": "M&S (temp closed), 13, George Street, Petersham, London Borough of Richmond upon Thames, Greater London, England, TW9 1JY, United Kingdom"
+  },
+  "catford – o/s admiral, rushey green": {
+    "lat": 51.4467136,
+    "lng": -0.0191832,
+    "matched": "Admiral, 116-118, Rushey Green, Ladywell, London Borough of Lewisham, Greater London, England, SE6 4HW, United Kingdom"
+  },
+  "lewisham – clock tower, high street": {
+    "lat": 51.462454,
+    "lng": -0.010124,
+    "matched": "Lewisham Clock Tower (geocoder put it elsewhere)"
+  },
+  "romford – suth street, o/s santander": {
+    "lat": 51.569349,
+    "lng": 0.186787,
+    "matched": "South Street, Romford (geocoder put it elsewhere)"
+  },
+  "woolwich- powis, o/s popeyes": {
+    "lat": 51.4912542,
+    "lng": 0.0666486,
+    "matched": "Popeyes, 47, Powis Street, Callis Yard, Glyndon, Plumstead, Royal Borough of Greenwich, Greater London, England, SE18 6HZ, United Kingdom"
+  },
+  "romford – south street o/s slug and lettuce": {
+    "lat": 51.5757927,
+    "lng": 0.1831234,
+    "matched": "Slug and Lettuce, South Street, Rush Green, London Borough of Havering, Greater London, England, RM1 1RX, United Kingdom"
+  },
+  "ealing b’way stn": {
+    "lat": 51.5140203,
+    "lng": -0.3022152,
+    "matched": "Ealing Broadway Station, The Broadway, Park Royal, London Borough of Ealing, Greater London, England, W5 5JS, United Kingdom"
+  },
+  "croydon, o/s barclays, church st": {
+    "lat": 51.373648,
+    "lng": -0.10418,
+    "matched": "Church Street, Croydon (geocoder put it elsewhere)"
+  },
+  "high st, sutton, o/s m&s": {
+    "lat": 51.3723026,
+    "lng": -0.1665968,
+    "matched": "M&S Food, 4, Green Wrythe Lane, The Wrythe, Carshalton, Greater London, England, SM5 2DW, United Kingdom"
+  },
+  "woolwich – powis street, o/s superdrug": {
+    "lat": 51.4911164,
+    "lng": 0.0677568,
+    "matched": "Superdrug, Powis Street, Callis Yard, Glyndon, Plumstead, Royal Borough of Greenwich, Greater London, England, SE18 6HZ, United Kingdom"
+  },
+  "thornton heath – outside thornton heath station": {
+    "lat": 51.3985808,
+    "lng": -0.1000928,
+    "matched": "Thornton Heath Station, Brigstock Road, Thornton Heath, London Borough of Croydon, Greater London, England, CR7 8RX, United Kingdom"
+  },
+  "ealing broadway – the broadway j/w spring bridge road": {
+    "lat": 51.5149803,
+    "lng": -0.3004067,
+    "matched": "Ealing Broadway, The Broadway, Park Royal, London Borough of Ealing, Greater London, England, W5 2NU, United Kingdom"
+  },
+  "romford - south street o/s slug and lettuce": {
+    "lat": 51.5757927,
+    "lng": 0.1831234,
+    "matched": "Slug and Lettuce, South Street, Rush Green, London Borough of Havering, Greater London, England, RM1 1RX, United Kingdom"
+  },
+  "o/s superdrug, high st, sutton": {
+    "lat": 51.3643886,
+    "lng": -0.1934286,
+    "matched": "Superdrug, 150, High Street, Benhilton, London Borough of Sutton, Greater London, England, SM1 1LX, United Kingdom"
+  },
+  "northend, croydon – o/s m&s": {
+    "lat": 51.3435412,
+    "lng": -0.1066562,
+    "matched": "Site for the M&S Food store, Purley, London Borough of Croydon, Greater London, England, CR8 2BJ, United Kingdom"
+  },
+  "woolwich – o/s footlocker, powis street": {
+    "lat": 51.491648,
+    "lng": 0.065666,
+    "matched": "Powis Street, Woolwich (geocoder put it elsewhere)"
+  },
+  "catford – outside admiral on rushey green": {
+    "lat": 51.446992,
+    "lng": -0.018375,
+    "matched": "Rushey Green (geocoder put it elsewhere)"
+  },
+  "whitechapel – whitechapel road j/w vallance road": {
+    "lat": 51.5193609,
+    "lng": -0.0631306,
+    "matched": "Vallance Confectionery, 26, Vallance Road, St. George in the East, Whitechapel, London Borough of Tower Hamlets, Greater London, England, E1 5HR, United Kingdom"
+  },
+  "oxford circus – oxford street j/w argyle street": {
+    "lat": 51.5153611,
+    "lng": -0.1407785,
+    "matched": "Oxford Circus, Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1D 2LT, United Kingdom"
+  },
+  "kingston – clarence st j/w eden st": {
+    "lat": 51.4119331,
+    "lng": -0.2992998,
+    "matched": "Odeon Kingston, Clarence Street, Norbiton, Kingston upon Thames, Greater London, England, KT1 1QP, United Kingdom"
+  },
+  "westminster - wardour st (soho), opposite bubblewrap shop": {
+    "lat": 51.5109162,
+    "lng": -0.131449,
+    "matched": "W London, 10, Wardour Street, Chinatown, City of Westminster, Greater London, England, W1D 6QF, United Kingdom"
+  },
+  "southall – south road, o/s kitchenware shop": {
+    "lat": 51.5060205,
+    "lng": -0.3775015,
+    "matched": "Southall, South Road, Southall, Greater London, England, UB2 4AA, United Kingdom"
+  },
+  "hounslow – high street j/w douglas rd": {
+    "lat": 51.4689765,
+    "lng": -0.3613855,
+    "matched": "Douglas Road, High Street, Worton, London Borough of Hounslow, Greater London, England, TW3 1QL, United Kingdom"
+  },
+  "tooting – o/s tooting broadway station": {
+    "lat": 51.427566,
+    "lng": -0.1679587,
+    "matched": "Tooting Broadway Station, Mitcham Road, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TF, United Kingdom"
+  },
+  "bethnal green – bethnal green road j/w wilmot street": {
+    "lat": 51.5270192,
+    "lng": -0.0600003,
+    "matched": "Wilmot Street, Bethnal Green Road, Spitalfields, Bethnal Green, London Borough of Tower Hamlets, Greater London, England, E2 0AN, United Kingdom"
+  },
+  "o2 arena – peninsula square": {
+    "lat": 51.5029366,
+    "lng": 0.0032029,
+    "matched": "The O2, Penrose Way, Greenwich Peninsula, Royal Borough of Greenwich, Greater London, England, SE10 0DX, United Kingdom"
+  },
+  "thornton heath – o/s thornton heath station": {
+    "lat": 51.3985808,
+    "lng": -0.1000928,
+    "matched": "Thornton Heath Station, Brigstock Road, Thornton Heath, London Borough of Croydon, Greater London, England, CR7 8RX, United Kingdom"
+  },
+  "hounslow – high street j/w montague road, o/s treaty": {
+    "lat": 51.4701873,
+    "lng": -0.3557033,
+    "matched": "Hounslow Food and Wine, 61, High Street, Worton, Hounslow, Greater London, England, TW3 1RB, United Kingdom"
+  },
+  "hounslow – high street, o/s paddy power": {
+    "lat": 51.5072033,
+    "lng": -0.2714684,
+    "matched": "Paddy Power, High Street, Acton, Greater London, England, W3 9NH, United Kingdom"
+  },
+  "westminster – wardour st (soho), opposite bubblewrap shop": {
+    "lat": 51.5109162,
+    "lng": -0.131449,
+    "matched": "W London, 10, Wardour Street, Chinatown, City of Westminster, Greater London, England, W1D 6QF, United Kingdom"
+  },
+  "westminster – leicester sq, o/s the hippodrome": {
+    "lat": 51.5101743,
+    "lng": -0.1289686,
+    "matched": "Global London, 30, Leicester Square, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2H 7LA, United Kingdom"
+  },
+  "croydon –o/s barclays, north end j/w church street": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "woolwich – powis st, o/s lloyds bank": {
+    "lat": 51.4909713,
+    "lng": 0.0675913,
+    "matched": "Lloyds Bank, 19-21, Powis Street, Callis Yard, Glyndon, Plumstead, Royal Borough of Greenwich, Greater London, England, SE18 6HZ, United Kingdom"
+  },
+  "wembley – high road os tk maxx": {
+    "lat": 51.5523886,
+    "lng": -0.2956773,
+    "matched": "TK Maxx, High Road, Alperton, Wembley, Greater London, England, HA9 7AJ, United Kingdom"
+  },
+  "harlesden – watlng ave": {
+    "lat": 51.5363567,
+    "lng": -0.257833,
+    "matched": "Harlesden, Acton Lane, Harlesden, London Borough of Brent, Greater London, England, NW10 7AA, United Kingdom"
+  },
+  "peckham - rye lane j/w peckham high street": {
+    "lat": 51.4708931,
+    "lng": -0.0669888,
+    "matched": "Peckham Levels, 95a, Rye Lane, Peckham, London Borough of Southwark, Greater London, England, SE15 4ST, United Kingdom"
+  },
+  "peckham – rye lane, opposite iceland": {
+    "lat": 51.4703293,
+    "lng": -0.0691035,
+    "matched": "Iceland, 74, Rye Lane, Peckham, London Borough of Southwark, Greater London, England, SE15 5EX, United Kingdom"
+  },
+  "barking – barking high st j/w station parade": {
+    "lat": 51.5402677,
+    "lng": 0.0793235,
+    "matched": "Barking, Station Parade, Thames View, Barking, Greater London, England, IG11 8TU, United Kingdom"
+  },
+  "dagenham – heathway o/s starbucks": {
+    "lat": 51.541209,
+    "lng": 0.1483115,
+    "matched": "Starbucks, Heathway, Dagenham, London Borough of Barking and Dagenham, Greater London, England, RM10 8RE, United Kingdom"
+  },
+  "haringey – o/s mcdonalds, high road, wood green": {
+    "lat": 51.595764,
+    "lng": -0.109105,
+    "matched": "Wood Green station (geocoder put it elsewhere)"
+  },
+  "enfield – fore street, o/s mcdonalds": {
+    "lat": 51.615723,
+    "lng": -0.064119,
+    "matched": "Fore Street, Edmonton (geocoder put it elsewhere)"
+  },
+  "ilford – high road j/w clements road": {
+    "lat": 51.557995,
+    "lng": 0.074211,
+    "matched": "Clements Road, Ilford (geocoder put it elsewhere)"
+  },
+  "barking – station parade – o/s lord pharmacy": {
+    "lat": 51.5402677,
+    "lng": 0.0793235,
+    "matched": "Barking, Station Parade, Thames View, Barking, Greater London, England, IG11 8TU, United Kingdom"
+  },
+  "haringey- high road o/s asda": {
+    "lat": 51.5936113,
+    "lng": -0.0690374,
+    "matched": "Asda, 490, High Road, Tottenham Hale, West Green, London Borough of Haringey, Greater London, England, N17 9JF, United Kingdom"
+  },
+  "southwark – walworth road j/w east street": {
+    "lat": 51.4869686,
+    "lng": -0.0951927,
+    "matched": "East Street, Walworth Road, Browning Estate, Walworth, London Borough of Southwark, Greater London, England, SE17 2NA, United Kingdom"
+  },
+  "haringey – o/s jd sports high road wood green": {
+    "lat": 51.5928583,
+    "lng": -0.1061038,
+    "matched": "JD Sports, High Road, Hornsey Park, Harringay, Wood Green, Greater London, England, N22 6DH, United Kingdom"
+  },
+  "peckham – rye lane o/s givane fashion": {
+    "lat": 51.4708931,
+    "lng": -0.0669888,
+    "matched": "Peckham Levels, 95a, Rye Lane, Peckham, London Borough of Southwark, Greater London, England, SE15 4ST, United Kingdom"
+  },
+  "barnet – burnt oak, watling ave o/s glitter and glamour shop": {
+    "lat": 51.6052085,
+    "lng": -0.2547089,
+    "matched": "Barnet Burnt Oak Leisure Centre, Watling Avenue, Burnt Oak, Colindale, London Borough of Barnet, Greater London, England, HA8 0NJ, United Kingdom"
+  },
+  "brent – burnt oak o/s glitter & glamour near bo tube": {
+    "lat": 51.602688,
+    "lng": -0.264204,
+    "matched": "Burnt Oak station (geocoder put it elsewhere)"
+  },
+  "dalston jw ridley road market": {
+    "lat": 51.5481314,
+    "lng": -0.0726387,
+    "matched": "Ridley Road Market, Birkbeck Road, De Beauvoir Town, Shacklewell, London Borough of Hackney, Greater London, England, E8 2LG, United Kingdom"
+  },
+  "hackney os m&s mare st": {
+    "lat": 51.5475912,
+    "lng": -0.0553837,
+    "matched": "M&S Food, 351, Mare Street, Lower Clapton, Hackney, London Borough of Hackney, Greater London, England, E8 1JB, United Kingdom"
+  },
+  "shepherds bush – uxbridge road o/s wenzels bakery": {
+    "lat": 51.5065901,
+    "lng": -0.2313901,
+    "matched": "Shepherds Bush Mosque and Muslim Cultural Centre, 302, Uxbridge Road, Shepherd's Bush, London Borough of Hammersmith and Fulham, Greater London, England, W12 7LJ, United Kingdom"
+  },
+  "shepherds bush – westfield o/s bens cookies": {
+    "lat": 51.5040544,
+    "lng": -0.2247685,
+    "matched": "Dorsett Shepherds Bush London, 58, Shepherds Bush Green, Shepherd's Bush, London Borough of Hammersmith and Fulham, Greater London, England, W12 8QE, United Kingdom"
+  },
+  "walthamstow - high street, town square": {
+    "lat": 51.583066,
+    "lng": -0.0276695,
+    "matched": "Dental Design Studio Walthamstow, 129, High Street, Leyton, Walthamstow, Greater London, England, E17 6QA, United Kingdom"
+  },
+  "east ham, high st jw caulfield rd": {
+    "lat": 51.537222,
+    "lng": 0.055966,
+    "matched": "Caulfield Road, East Ham (geocoder put it elsewhere)"
+  },
+  "uxbridge – uxbridge high st os sports direct": {
+    "lat": 51.5463922,
+    "lng": -0.4794842,
+    "matched": "Sports Direct, High Street, Hillingdon, London Borough of Hillingdon, Greater London, England, UB8 1UT, United Kingdom"
+  },
+  "acton – kings st os morrisons": {
+    "lat": 51.50797,
+    "lng": -0.272102,
+    "matched": "King Street, Acton (geocoder put it elsewhere)"
+  },
+  "romford – south street os santander": {
+    "lat": 51.5767526,
+    "lng": 0.1821876,
+    "matched": "Santander, South Street, Rush Green, London Borough of Havering, Greater London, England, RM1 1RB, United Kingdom"
+  },
+  "ilford – high road jw clements road": {
+    "lat": 51.557995,
+    "lng": 0.074211,
+    "matched": "Clements Road, Ilford (geocoder put it elsewhere)"
+  },
+  "dagenham - heathway os starbucks": {
+    "lat": 51.541209,
+    "lng": 0.1483115,
+    "matched": "Starbucks, Heathway, Dagenham, London Borough of Barking and Dagenham, Greater London, England, RM10 8RE, United Kingdom"
+  },
+  "westminster- edgware road j/w penfold place": {
+    "lat": 51.521004,
+    "lng": -0.170578,
+    "matched": "Penfold Place (geocoder put it elsewhere)"
+  },
+  "hounslow – high st os mcdonalds": {
+    "lat": 51.4701873,
+    "lng": -0.3557033,
+    "matched": "Hounslow Food and Wine, 61, High Street, Worton, Hounslow, Greater London, England, TW3 1RB, United Kingdom"
+  },
+  "hammersmith – o/s metro bank entrance on kings street": {
+    "lat": 51.493086,
+    "lng": -0.236417,
+    "matched": "King Street, Hammersmith (geocoder put it elsewhere)"
+  },
+  "east ham, high street north. o/s halifax": {
+    "lat": 51.5361815,
+    "lng": 0.0525968,
+    "matched": "Halifax, High Street North, Plashet, East Ham, Greater London, England, E6 2HT, United Kingdom"
+  },
+  "ilford, high road, o/s exchange.": {
+    "lat": 51.6187558,
+    "lng": -0.177262,
+    "matched": "North Finchley Telephone Exchange, 885, High Road, Whetstone, London Borough of Barnet, Greater London, England, N12 8QA, United Kingdom"
+  },
+  "earls court – earls court road o/s cafe nero": {
+    "lat": 51.4908804,
+    "lng": -0.1930946,
+    "matched": "City Continental Kensington London, 11-13, Penywern Road, Earl's Court, Royal Borough of Kensington and Chelsea, Greater London, England, SW5 9TT, United Kingdom"
+  },
+  "stratford, broadway outside mcdonalds.": {
+    "lat": 51.5403263,
+    "lng": 0.0011722,
+    "matched": "Stratford House, 21-23, Broadway, Stratford, London Borough of Newham, Greater London, England, E15 4BQ, United Kingdom"
+  },
+  "catford – rush green o/s macsh by cat statue": {
+    "lat": 51.446992,
+    "lng": -0.018375,
+    "matched": "Rushey Green (geocoder put it elsewhere)"
+  },
+  "bexleyheath – broadway roman road j/w townley road": {
+    "lat": 51.45173,
+    "lng": 0.141152,
+    "matched": "Townley Road, Bexleyheath (geocoder put it elsewhere)"
+  },
+  "westminster, carnaby street j/w little marlborough street.": {
+    "lat": 51.51301,
+    "lng": -0.138669,
+    "matched": "Carnaby Street (geocoder put it elsewhere)"
+  },
+  "westminster, o/s tumi,130 regents street": {
+    "lat": 51.510962,
+    "lng": -0.138684,
+    "matched": "130 Regent Street (geocoder put it elsewhere)"
+  },
+  "westminster, coventry street o/s best food to go.": {
+    "lat": 51.5102865,
+    "lng": -0.1318098,
+    "matched": "London Impression, Coventry Street, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, W1D 7AG, United Kingdom"
+  },
+  "westminster, cranbourn street o/s star gifts.": {
+    "lat": 51.5117209,
+    "lng": -0.1276998,
+    "matched": "Star Gifts, Cranbourn Street, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2H 7AA, United Kingdom"
+  },
+  "croydon, north end, o/s barclays.": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "westminster o/s tumi,130 regents street": {
+    "lat": 51.510962,
+    "lng": -0.138684,
+    "matched": "130 Regent Street (geocoder put it elsewhere)"
+  },
+  "croydon, north end. o/s barclays.": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "westminster, leicester sq, o/s hippodrome.": {
+    "lat": 51.5114647,
+    "lng": -0.1285648,
+    "matched": "Hippodrome Casino, Leicester Square, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2H 7JH, United Kingdom"
+  },
+  "westminster villiers street o/s arches shopping centre.": {
+    "lat": 51.5079921,
+    "lng": -0.123439,
+    "matched": "London Memorabilia, 39-41, Villiers Street, Westminster, Covent Garden, City of Westminster, Greater London, England, WC2N 6NJ, United Kingdom"
+  },
+  "woolwich - powis street – o/s eva shop": {
+    "lat": 51.4923324,
+    "lng": 0.0630677,
+    "matched": "Travelodge London Woolwich, 129, Powis Street, Callis Yard, Charlton Riverside, Royal Borough of Greenwich, Greater London, England, SE18 6LQ, United Kingdom"
+  },
+  "woolwich- general gordon place j/w greens end": {
+    "lat": 51.4905871,
+    "lng": 0.0680523,
+    "matched": "Greens End, Callis Yard, Glyndon, Plumstead, Royal Borough of Greenwich, Greater London, England, SE18 6LE, United Kingdom"
+  },
+  "lewisham – high street o/s h&m": {
+    "lat": 51.3639612,
+    "lng": -0.1932837,
+    "matched": "H&M, High Street, Benhilton, London Borough of Sutton, Greater London, England, SM1 1LX, United Kingdom"
+  },
+  "croydon, north end o/s barclays": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "westminster, oxford circus j/w argyle st": {
+    "lat": 51.515462,
+    "lng": -0.140811,
+    "matched": "Oxford Circus (geocoder put it elsewhere)"
+  },
+  "croydon, north end, o/s barclays": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "coventry st, piccadilly": {
+    "lat": 51.5100398,
+    "lng": -0.1339363,
+    "matched": "Coventry Street, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, W1J 0DA, United Kingdom"
+  },
+  "brigstock rd, thornton heath": {
+    "lat": 51.3974576,
+    "lng": -0.1036193,
+    "matched": "Brigstock Road, Thornton Heath, London Borough of Croydon, Greater London, England, CR7 7JB, United Kingdom"
+  },
+  "walthamstow town square.": {
+    "lat": 51.5837799,
+    "lng": -0.0213461,
+    "matched": "Walthamstow Town Square, Leyton, London Borough of Waltham Forest, Greater London, England, E17 7JN, United Kingdom"
+  },
+  "tooting b’way, o/s train stn.": {
+    "lat": 51.4277387,
+    "lng": -0.1682905,
+    "matched": "Tooting Broadway, Tooting High Street, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TA, United Kingdom"
+  },
+  "st ann’s road, harrow": {
+    "lat": 51.5814309,
+    "lng": -0.335805,
+    "matched": "St Ann's Road, Harrow St Ann's Quarter, Greenhill, Wealdstone, London Borough of Harrow, Greater London, England, HA1 1JU, United Kingdom"
+  },
+  "st john’s hill, clapham junction": {
+    "lat": 51.4635697,
+    "lng": -0.1681452,
+    "matched": "Saint John's Hill, York Road Estate, Clapham Junction, London Borough of Wandsworth, Greater London, England, SW11 1PN, United Kingdom"
+  },
+  "wealdstone high st, o/s asda.": {
+    "lat": 51.5948645,
+    "lng": -0.3356842,
+    "matched": "Asda, High Street, Wealdstone, London Borough of Harrow, Greater London, England, HA3 5DE, United Kingdom"
+  },
+  "wimbledon bridge, o/s wimbledon train station.": {
+    "lat": 51.4209422,
+    "lng": -0.2067755,
+    "matched": "Wimbledon Bridge, Merton Park, London Borough of Merton, Greater London, England, SW19 7NW, United Kingdom"
+  },
+  "high st, east ham": {
+    "lat": 51.5303984,
+    "lng": 0.0215541,
+    "matched": "High Street, Plaistow, London Borough of Newham, Greater London, England, E13 0AJ, United Kingdom"
+  },
+  "broadway, stratford o/s mcdonald's": {
+    "lat": 51.5436971,
+    "lng": -0.006728,
+    "matched": "McDonald's, Montfichet Road, Stratford, London Borough of Newham, Greater London, England, E20 1EH, United Kingdom"
+  },
+  "earls ct rd, earls court": {
+    "lat": 51.4908804,
+    "lng": -0.1930946,
+    "matched": "City Continental Kensington London, 11-13, Penywern Road, Earl's Court, Royal Borough of Kensington and Chelsea, Greater London, England, SW5 9TT, United Kingdom"
+  },
+  "tooting b’way o/s station.": {
+    "lat": 51.4277387,
+    "lng": -0.1682905,
+    "matched": "Tooting Broadway, Tooting High Street, Tooting Graveney, Furzedown, London Borough of Wandsworth, Greater London, England, SW17 0TA, United Kingdom"
+  },
+  "st ann’s rd, harrow": {
+    "lat": 51.5814309,
+    "lng": -0.335805,
+    "matched": "St Ann's Road, Harrow St Ann's Quarter, Greenhill, Wealdstone, London Borough of Harrow, Greater London, England, HA1 1JU, United Kingdom"
+  },
+  "broadway, stratford, o/s mcdonalds": {
+    "lat": 51.5417359,
+    "lng": 0.0035573,
+    "matched": "Broadway, Stratford, London Borough of Newham, Greater London, England, E15 4BF, United Kingdom"
+  },
+  "westfield, stratford o/s m&s": {
+    "lat": 51.5425616,
+    "lng": -0.0052957,
+    "matched": "M&S Food, The Street, Stratford, London Borough of Newham, Greater London, England, E20 1NU, United Kingdom"
+  },
+  "high st, uxbridge": {
+    "lat": 51.5486582,
+    "lng": -0.481491,
+    "matched": "High Street, Ickenham, London Borough of Hillingdon, Greater London, England, UB8 1JT, United Kingdom"
+  },
+  "stn parade, barking": {
+    "lat": 51.5384217,
+    "lng": 0.0802334,
+    "matched": "Station Parade, Thames View, London Borough of Barking and Dagenham, Greater London, England, IG11 8DN, United Kingdom"
+  },
+  "seven sisters high rd jw west green road o/s costa": {
+    "lat": 51.5856845,
+    "lng": -0.071559,
+    "matched": "College of North East London, High Road, Seven Sisters, Tottenham Hale, West Green, London Borough of Haringey, Greater London, England, N15 4DG, United Kingdom"
+  },
+  "belvedere rd, waterloo": {
+    "lat": 51.5026927,
+    "lng": -0.1176318,
+    "matched": "Belvedere Road, South Bank, Waterloo, London Borough of Lambeth, Greater London, England, SE1 7GH, United Kingdom"
+  },
+  "peckham, o/s 224 walworth rd": {
+    "lat": 51.4719016,
+    "lng": -0.0812736,
+    "matched": "JUDE STARK STUDIO@The London Stained Glass Co., Rear of 36-38, Peckham Road, Denmark Hill, Camberwell, London Borough of Southwark, Greater London, England, SE5 8QT, United Kingdom"
+  },
+  "crisp st, poplar": {
+    "lat": 51.512129,
+    "lng": -0.014437,
+    "matched": "Chrisp Street Market (the record spells it Crisp)"
+  },
+  "high rd, ilford": {
+    "lat": 51.5663564,
+    "lng": 0.1086405,
+    "matched": "High Road, Goodmayes, Seven Kings, London Borough of Redbridge, Greater London, England, IG3 8TD, United Kingdom"
+  },
+  "clapham high street, o/s o'neil's.": {
+    "lat": 51.4654853,
+    "lng": -0.1323141,
+    "matched": "Clapham High Street, Old Station Way, Clapham, London Borough of Lambeth, Greater London, England, SW4 6DA, United Kingdom"
+  },
+  "north end, croydon. o/s barclays": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "high rd, wood green o/s library": {
+    "lat": 51.5911303,
+    "lng": -0.1432651,
+    "matched": "Muswell Hill Library, Queens Avenue, Fortis Green, Muswell Hill, London Borough of Haringey, Greater London, England, N10 3PE, United Kingdom"
+  },
+  "heathway, dagenham": {
+    "lat": 51.552939,
+    "lng": 0.1473031,
+    "matched": "Heathway, Becontree Heath, London Borough of Barking and Dagenham, Greater London, England, RM9 5AZ, United Kingdom"
+  },
+  "palace exchange, enfield – hatton walk o/s nero": {
+    "lat": 51.6519717,
+    "lng": -0.0821374,
+    "matched": "Caffè Nero, Hatton Walk, Southbury, London Borough of Enfield, Greater London, England, EN2 6LF, United Kingdom"
+  },
+  "o/s m&s, mare st, hackney": {
+    "lat": 51.5475912,
+    "lng": -0.0553837,
+    "matched": "M&S Food, 351, Mare Street, Lower Clapton, Hackney, London Borough of Hackney, Greater London, England, E8 1JB, United Kingdom"
+  },
+  "o/s m&s north end, croydon": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "matched": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "o/s ben’s cookies, westfield, shepherds bush": {
+    "lat": 51.5078125,
+    "lng": -0.2232212,
+    "matched": "Ben's Cookies, Ariel Way, Shepherd's Bush, London Borough of Hammersmith and Fulham, Greater London, England, W12 7RY, United Kingdom"
+  },
+  "kings cross, opposite mcdonalds 13-21 euston road": {
+    "lat": 51.5323954,
+    "lng": -0.1230224,
+    "matched": "London King's Cross, Euston Road, King's Cross, London Borough of Camden, Greater London, England, N1C 4AP, United Kingdom"
+  },
+  "o/s ridley road market, kingsland high st": {
+    "lat": 51.5481314,
+    "lng": -0.0726387,
+    "matched": "Ridley Road Market, Ridley Road, De Beauvoir Town, Shacklewell, London Borough of Hackney, Greater London, England, E8 2NH, United Kingdom"
+  },
+  "o/s 36 powis st, woolwich": {
+    "lat": 51.4916482,
+    "lng": 0.0656659,
+    "matched": "Powis Street, Callis Yard, Glyndon, Charlton Riverside, Royal Borough of Greenwich, Greater London, England, SE18 6LY, United Kingdom"
+  },
+  "o/s h&m high st, lewisham": {
+    "lat": 51.4608878,
+    "lng": -0.0115219,
+    "matched": "H&M, 156-160, Lewisham High Street, Mercator Estate, Ladywell, London Borough of Lewisham, Greater London, England, SE13 6JL, United Kingdom"
+  },
+  "edgware rd j/w penfold place, westminster": {
+    "lat": 51.5212764,
+    "lng": -0.1699818,
+    "matched": "Penfold Place, Paddington, City of Westminster, Greater London, England, NW1 6RT, United Kingdom"
+  },
+  "camden high rd, o/s superdrug": {
+    "lat": 51.5385719,
+    "lng": -0.1936355,
+    "matched": "Superdrug, 82-84, Kilburn High Road, Kilburn, London Borough of Camden, Greater London, England, NW6 6JE, United Kingdom"
+  },
+  "o/s barclays, north end, croydon": {
+    "lat": 51.3739143,
+    "lng": -0.100672,
+    "matched": "Barclays, 1, North End, Broad Green, London Borough of Croydon, Greater London, England, CR0 1UG, United Kingdom"
+  },
+  "o/s taco bell, uxbridge rd, shepherds buh": {
+    "lat": 51.5045492,
+    "lng": -0.2196283,
+    "matched": "Taco Bell, 64, Uxbridge Road, Shepherd's Bush, London Borough of Hammersmith and Fulham, Greater London, England, W12 8LP, United Kingdom"
+  },
+  "o/s boxpark, george st, croydon": {
+    "lat": 51.3749901,
+    "lng": -0.0935161,
+    "matched": "CoqFighter, 99, George Street, Selhurst, London Borough of Croydon, Greater London, England, CR0 1LD, United Kingdom"
+  },
+  "stratford – o/s stratford station, newham": {
+    "lat": 51.5416543,
+    "lng": -0.004785,
+    "matched": "Stratford Station, Montfichet Road, Stratford, London Borough of Newham, Greater London, England, E20 1NU, United Kingdom"
+  },
+  "oxford circus (technical fault stopped deployment), westminster": {
+    "lat": 51.5154418,
+    "lng": -0.1419563,
+    "matched": "Oxford Circus, Regent Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1C 1DE, United Kingdom"
+  },
+  "oxford circus j/w regent st, westminster": {
+    "lat": 51.5154418,
+    "lng": -0.1419563,
+    "matched": "Oxford Circus, Regent Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1C 1DE, United Kingdom"
+  },
+  "oxford circus - oxford st j/w argyll st, westminster": {
+    "lat": 51.5153611,
+    "lng": -0.1407785,
+    "matched": "Oxford Circus, Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1D 2LT, United Kingdom"
+  },
+  "leicester square – o/s hippodrome, westminster": {
+    "lat": 51.5114647,
+    "lng": -0.1285648,
+    "matched": "Hippodrome Casino, Leicester Square, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, WC2H 7JH, United Kingdom"
+  },
+  "oxford circus – oxford st j/w argyll st, westminster.": {
+    "lat": 51.5153611,
+    "lng": -0.1407785,
+    "matched": "Oxford Circus, Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1D 2LT, United Kingdom"
+  },
+  "oxford circus – oxford st j/w argyll st, westminster": {
+    "lat": 51.5153611,
+    "lng": -0.1407785,
+    "matched": "Oxford Circus, Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1D 2LT, United Kingdom"
+  },
+  "oxford circus – oxford street j/w argyll st, westminster": {
+    "lat": 51.5153611,
+    "lng": -0.1407785,
+    "matched": "Oxford Circus, Oxford Street, East Marylebone, Mayfair, City of Westminster, Greater London, England, W1D 2LT, United Kingdom"
+  },
+  "piccadilly circus - j/w coventry road, westminster": {
+    "lat": 51.5101383,
+    "lng": -0.133936,
+    "matched": "Piccadilly Circus, St. James's, East Marylebone, Covent Garden, City of Westminster, Greater London, England, W1J 0DA, United Kingdom"
+  },
+  "clapham junc": {
+    "lat": 51.464459,
+    "lng": -0.170518,
+    "matched": "Clapham Junction (geocoder put it elsewhere)"
+  },
+  "clapham junc, o/s cafe nero.": {
+    "lat": 51.464459,
+    "lng": -0.170518,
+    "matched": "Clapham Junction (geocoder put it elsewhere)"
+  },
+  "northumberland pk br station": {
+    "lat": 51.602188,
+    "lng": -0.053982,
+    "matched": "Northumberland Park station (geocoder put it elsewhere)"
+  },
+  "o/s hammersmith tube j/w kings street": {
+    "lat": 51.493086,
+    "lng": -0.236417,
+    "matched": "King Street, Hammersmith (geocoder put it elsewhere)"
   }
 }

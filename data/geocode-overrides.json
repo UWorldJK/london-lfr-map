@@ -164,5 +164,220 @@
     "lng": -0.021346,
     "note": "Geocoded as \"Walthamstow Town Square\""
   },
-  "Millwall v West Ham, Redwood": null
+  "Millwall v West Ham, Redwood": null,
+  "Camden": {
+    "lat": 51.539398,
+    "lng": -0.141557,
+    "note": "Camden Town Station (geocoder put it elsewhere)"
+  },
+  "Richmond": {
+    "lat": 51.463278,
+    "lng": -0.301569,
+    "note": "Richmond Station (geocoder put it elsewhere)"
+  },
+  "Clapham Junc": {
+    "lat": 51.464459,
+    "lng": -0.170518,
+    "note": "Clapham Junction (geocoder put it elsewhere)"
+  },
+  "Clapham Junc, O/S Cafe Nero.": {
+    "lat": 51.464459,
+    "lng": -0.170518,
+    "note": "Clapham Junction (geocoder put it elsewhere)"
+  },
+  "Poplar – Vesey Path": {
+    "lat": 51.512129,
+    "lng": -0.014437,
+    "note": "Vesey Path (geocoder put it elsewhere)"
+  },
+  "Uxbridge Rd, Shepherds Bush": {
+    "lat": 51.504852,
+    "lng": -0.224727,
+    "note": "Shepherds Bush Green (geocoder put it elsewhere)"
+  },
+  "Stratford, Westfields": {
+    "lat": 51.543064,
+    "lng": -0.006417,
+    "note": "Westfield Stratford City (geocoder put it elsewhere)"
+  },
+  "East Ham, High Road North": {
+    "lat": 51.547774,
+    "lng": 0.048641,
+    "note": "High Street North, East Ham (geocoder put it elsewhere)"
+  },
+  "Islington, Highbury Corner": {
+    "lat": 51.545626,
+    "lng": -0.10222,
+    "note": "Highbury Corner (geocoder put it elsewhere)"
+  },
+  "Westminster, Savoy Place": {
+    "lat": 51.509162,
+    "lng": -0.121026,
+    "note": "Savoy Place (geocoder put it elsewhere)"
+  },
+  "Westminster, The Mall": {
+    "lat": 51.506082,
+    "lng": -0.130261,
+    "note": "The Mall, St James (geocoder put it elsewhere)"
+  },
+  "Westminster, Birdcage walk": {
+    "lat": 51.500289,
+    "lng": -0.140018,
+    "note": "Birdcage Walk (geocoder put it elsewhere)"
+  },
+  "Haringey, Love Lane": {
+    "lat": 51.604552,
+    "lng": -0.070489,
+    "note": "Love Lane, Tottenham (geocoder put it elsewhere)"
+  },
+  "Croydon, Northend": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "note": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "Croydon, Northend- O/S M&S": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "note": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "Croydon, Northend – opposite M&S": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "note": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "O/S M&S North End, Croydon": {
+    "lat": 51.37566,
+    "lng": -0.101318,
+    "note": "North End, Croydon (geocoder put it elsewhere)"
+  },
+  "Westminster, Split deployment Oxford St J/W Argyll St then moved to Wardour Street (Soho)": {
+    "lat": 51.515002,
+    "lng": -0.141071,
+    "note": "Argyll Street, Soho (geocoder put it elsewhere)"
+  },
+  "Duke St, London Bridge": {
+    "lat": 51.505885,
+    "lng": -0.086728,
+    "note": "Duke Street Hill (geocoder put it elsewhere)"
+  },
+  "London Bridge – O/S London Bridge Station, Borough High Street": {
+    "lat": 51.504876,
+    "lng": -0.085147,
+    "note": "London Bridge station (geocoder put it elsewhere)"
+  },
+  "Lewisham – Clock Tower, High Street": {
+    "lat": 51.462454,
+    "lng": -0.010124,
+    "note": "Lewisham Clock Tower (geocoder put it elsewhere)"
+  },
+  "Romford – Suth Street, O/S Santander": {
+    "lat": 51.569349,
+    "lng": 0.186787,
+    "note": "South Street, Romford (geocoder put it elsewhere)"
+  },
+  "Croydon, O/S Barclays, Church St": {
+    "lat": 51.373648,
+    "lng": -0.10418,
+    "note": "Church Street, Croydon (geocoder put it elsewhere)"
+  },
+  "Woolwich – O/S Footlocker, Powis Street": {
+    "lat": 51.491648,
+    "lng": 0.065666,
+    "note": "Powis Street, Woolwich (geocoder put it elsewhere)"
+  },
+  "Catford – Outside Admiral on Rushey Green": {
+    "lat": 51.446992,
+    "lng": -0.018375,
+    "note": "Rushey Green (geocoder put it elsewhere)"
+  },
+  "Catford – Rush Green O/S Macsh by Cat Statue": {
+    "lat": 51.446992,
+    "lng": -0.018375,
+    "note": "Rushey Green (geocoder put it elsewhere)"
+  },
+  "Northumberland Pk BR Station": {
+    "lat": 51.602188,
+    "lng": -0.053982,
+    "note": "Northumberland Park station (geocoder put it elsewhere)"
+  },
+  "Haringey – O/S McDonalds, High Road, Wood Green": {
+    "lat": 51.595764,
+    "lng": -0.109105,
+    "note": "Wood Green station (geocoder put it elsewhere)"
+  },
+  "Enfield – Fore Street, O/S McDonalds": {
+    "lat": 51.615723,
+    "lng": -0.064119,
+    "note": "Fore Street, Edmonton (geocoder put it elsewhere)"
+  },
+  "Ilford – High Road J/W Clements Road": {
+    "lat": 51.557995,
+    "lng": 0.074211,
+    "note": "Clements Road, Ilford (geocoder put it elsewhere)"
+  },
+  "Ilford – High Road JW Clements Road": {
+    "lat": 51.557995,
+    "lng": 0.074211,
+    "note": "Clements Road, Ilford (geocoder put it elsewhere)"
+  },
+  "Brent – Burnt Oak O/S Glitter & Glamour near BO Tube": {
+    "lat": 51.602688,
+    "lng": -0.264204,
+    "note": "Burnt Oak station (geocoder put it elsewhere)"
+  },
+  "East Ham, High St JW Caulfield Rd": {
+    "lat": 51.537222,
+    "lng": 0.055966,
+    "note": "Caulfield Road, East Ham (geocoder put it elsewhere)"
+  },
+  "Acton – Kings St OS Morrisons": {
+    "lat": 51.50797,
+    "lng": -0.272102,
+    "note": "King Street, Acton (geocoder put it elsewhere)"
+  },
+  "Westminster- Edgware Road J/W Penfold Place": {
+    "lat": 51.521004,
+    "lng": -0.170578,
+    "note": "Penfold Place (geocoder put it elsewhere)"
+  },
+  "Hammersmith – O/S Metro Bank entrance on Kings Street": {
+    "lat": 51.493086,
+    "lng": -0.236417,
+    "note": "King Street, Hammersmith (geocoder put it elsewhere)"
+  },
+  "O/S Hammersmith Tube J/W Kings Street": {
+    "lat": 51.493086,
+    "lng": -0.236417,
+    "note": "King Street, Hammersmith (geocoder put it elsewhere)"
+  },
+  "Bexleyheath – Broadway Roman Road J/W Townley Road": {
+    "lat": 51.45173,
+    "lng": 0.141152,
+    "note": "Townley Road, Bexleyheath (geocoder put it elsewhere)"
+  },
+  "Westminster, Carnaby Street J/W Little Marlborough Street.": {
+    "lat": 51.51301,
+    "lng": -0.138669,
+    "note": "Carnaby Street (geocoder put it elsewhere)"
+  },
+  "Westminster, O/S Tumi,130 Regents Street": {
+    "lat": 51.510962,
+    "lng": -0.138684,
+    "note": "130 Regent Street (geocoder put it elsewhere)"
+  },
+  "Westminster O/S Tumi,130 Regents Street": {
+    "lat": 51.510962,
+    "lng": -0.138684,
+    "note": "130 Regent Street (geocoder put it elsewhere)"
+  },
+  "Westminster, Oxford Circus J/W Argyle St": {
+    "lat": 51.515462,
+    "lng": -0.140811,
+    "note": "Oxford Circus (geocoder put it elsewhere)"
+  },
+  "Crisp St, Poplar": {
+    "lat": 51.512129,
+    "lng": -0.014437,
+    "note": "Chrisp Street Market (the record spells it Crisp)"
+  }
 }

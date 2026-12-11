@@ -7,10 +7,10 @@ export const LONDON = {
 };
 
 export const TYPES = {
-  'met-deployment': { label: 'Police LFR deployment', color: '#d4351c' },
-  'fixed-police': { label: 'Fixed police LFR camera', color: '#6f3fb5' },
-  private: { label: 'Private / retail facial recognition', color: '#b85c00' },
-  other: { label: 'Other / unsure', color: '#44606e' },
+  'met-deployment': { label: 'Police LFR deployment', color: '#ff4f45' },
+  'fixed-police': { label: 'Fixed police LFR camera', color: '#a77bff' },
+  private: { label: 'Private / retail facial recognition', color: '#ffa43a' },
+  other: { label: 'Other / unsure', color: '#7fa3b5' },
 };
 
 export function inLondon(lat, lng) {
@@ -81,10 +81,17 @@ export function groupDeployments(deployments) {
   return { sites: [...sites.values()], unlocated };
 }
 
-// rangeDays: a number of days, or 'all'. Fixed cameras are always shown.
+// rangeDays: a number of days, 'all', or a year or span of years written as
+// 'year:2025' or 'year:2020-2022'. Fixed cameras are always shown.
 export function siteVisible(site, { types, rangeDays, today = new Date() }) {
   if (!types.has(site.type)) return false;
   if (!site.events || rangeDays === 'all') return true;
+  const years = /^year:(\d{4})(?:-(\d{4}))?$/.exec(String(rangeDays));
+  if (years) {
+    const from = `${years[1]}-01-01`;
+    const to = `${years[2] || years[1]}-12-31`;
+    return site.events.some((e) => e.date && e.date >= from && e.date <= to);
+  }
   const cutoff = new Date(today.getTime() - rangeDays * 86400000).toISOString().slice(0, 10);
   return site.events.some((e) => e.date && e.date >= cutoff);
 }
